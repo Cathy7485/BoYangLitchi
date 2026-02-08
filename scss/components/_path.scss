@@ -1,0 +1,13 @@
+.page-path {
+  font-size: 16px;
+  text-align: right;
+  margin-bottom: 16px;
+
+  a {
+    color: $black;
+
+    &:hover {
+      color: $primary;
+    }
+  }
+}

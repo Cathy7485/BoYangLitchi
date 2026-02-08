@@ -1,0 +1,35 @@
+.pagination {
+  margin-top: 80px;
+  justify-content: center;
+  align-items: center;
+
+  ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 48px;
+    height: 48px;
+    font-weight: bold;
+    border: solid 1px $gray-200;
+    background: $white;
+    color: $gray-400;
+
+    &.active {
+      background: $primary;
+      color: $white;
+    }
+  }
+
+  .prev-link {
+    img {
+      transform: scale(-1);
+    }
+  }
+}

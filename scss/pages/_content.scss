@@ -1,0 +1,9 @@
+.content {
+  position: relative;
+  padding: 80px 0;
+  overflow: hidden;
+
+  @include desktop {
+    padding: 48px 0;
+  }
+}

@@ -1,0 +1,43 @@
+.side-menu {
+  position: fixed;
+  right: 1.125rem;
+  bottom: 1.125rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  z-index: 9999;
+
+  @include desktop {
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    flex-direction: row;
+    gap: 0;
+  }
+}
+
+.menu-item {
+  width: 48px;
+  height: 48px;
+  background-color: $secondary;
+  color: white;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.2);
+  font-size: 14px;
+  transition: background-color 0.3s;
+
+  &.cart {
+    background-color: $accent-yellow;
+  }
+
+  &:hover {
+    background-color: $accent-green;
+  }
+
+  @include desktop {
+    width: 33.33%;
+  }
+}

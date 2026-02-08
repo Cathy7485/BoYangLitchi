@@ -1,0 +1,113 @@
+.header {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background: $primary;
+  color: white;
+
+  @include desktop {
+    position: relative;
+    flex-direction: row-reverse;
+    padding: 0 0.5rem;
+  }
+
+  .container {
+    @include desktop {
+      margin: 0;
+    }
+  }
+}
+
+.top-list {
+  display: flex;
+  width: 100%;
+  justify-content: flex-end;
+  align-items: center;
+  list-style: none;
+  padding-left: 0;
+  margin: 8px 0;
+  gap: 1rem;
+
+  li {
+    display: block;
+  }
+
+  .top-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    color: white;
+    font-weight: 700;
+    font-size: 1.25rem;
+    padding: 8px 16px;
+    transition: all 0.3s;
+
+    @include wide {
+      font-size: 1.125rem;
+      padding: 8px 10px;
+    }
+
+    &:hover {
+      background: $accent-green;
+      color: $primary;
+    }
+
+    .btn-text {
+      @include desktop {
+        display: none;
+      }
+    }
+
+    img {
+      margin-bottom: 0;
+    }
+  }
+
+  .cart-btn {
+    background: $accent-yellow;
+    color: $primary;
+  }
+}
+
+.logo-container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.logo {
+  display: block;
+  width: 178px;
+  height: 178px;
+  z-index: 1;
+  position: absolute;
+  top: -48px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  @include wide {
+    width: 148px;
+    height: 148px;
+    top: -60px;
+  }
+
+  @include desktop {
+    position: relative;
+    top: initial;
+    left: initial;
+    transform: initial;
+
+    width: 96px;
+    height: 96px;
+  }
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    margin-bottom: 0;
+  }
+}

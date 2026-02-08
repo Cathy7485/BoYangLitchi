@@ -1,0 +1,23 @@
+.sort-tag {
+  display: inline-block;
+  height: 36px;
+  padding: 4px 8px;
+  font-weight: 600;
+  text-align: center;
+
+  &.yellow-bg {
+    background: $accent-yellow;
+  }
+
+  &.green-bg {
+    background: $accent-green;
+    color: $white;
+  }
+
+  &.gray-bg {
+    background: $gray-400;
+    color: $gray-900;
+    padding: 4px 8px;
+    box-shadow: none;
+  }
+}

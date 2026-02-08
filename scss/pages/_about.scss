@@ -1,0 +1,43 @@
+.about-inner{
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-top: 16px;
+
+  .left{
+    width: 45%;
+
+    @include desktop {
+      width: 100%;
+    }
+  }
+
+  .right{ 
+    width: 50%;
+
+    @include desktop {
+      margin-top: 16px;
+      width: 100%;
+    }
+  }
+}
+
+.contest-year{
+  color: #4D2E00;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.contest-list{
+  list-style: none;
+  font-weight: 600;
+  font-size: 14px;
+  padding-left: 0;
+  margin-bottom: 0;
+  line-height: 21px
+}
+
+hr{
+  margin: 12px 0;
+}

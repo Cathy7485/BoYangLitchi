@@ -1,0 +1,15 @@
+a {
+  text-decoration: none;
+  color: $primary;
+  transition: all 0.3s;
+
+  &:hover {
+    color: $accent-orange;
+  }
+}
+
+img {
+  vertical-align: top;
+  border: none;
+  margin-bottom: 0;
+}

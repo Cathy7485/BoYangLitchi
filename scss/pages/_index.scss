@@ -1,0 +1,176 @@
+.block-margin {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+// 首頁main內容 間距
+.index-main {
+  display: flex;
+  flex-direction: column;
+  gap: 7.5rem;
+
+  @include tablet-landscape {
+    width: calc(100% - 3rem);
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+  }
+}
+
+.about-block {
+  position: relative;
+  display: flex;
+  border-top: 0.625rem solid #af7314;
+  border-bottom: 0.625rem solid #af7314;
+  overflow: hidden;
+
+  @include wide {
+    max-height: 640px;
+  }
+
+  @include desktop {
+    height: 570px;
+  }
+
+  @include tablet-landscape {
+    flex-direction: column;
+    max-height: initial;
+    height: auto;
+  }
+
+  &::before {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 350px;
+    position: absolute;
+    left: 0;
+    top: -350px;
+    background: $primary;
+    z-index: -1;
+  }
+
+  &::after {
+    content: "";
+    display: block;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 437px;
+    height: 364px;
+    background: url("../images/about-bg.png") no-repeat;
+    background-size: contain;
+    z-index: 0;
+
+    @include wide-xl {
+      width: 235px;
+      height: 196px;
+    }
+
+    @include wide {
+      width: 144px;
+      height: 120px;
+    }
+
+    @include desktop {
+      width: 210px;
+      height: 175px;
+    }
+  }
+
+  .img-box {
+    width: 100%;
+    max-width: 782px;
+
+    @include desktop {
+      display: none;
+    }
+
+    @include tablet-landscape {
+      display: block;
+      height: auto;
+    }
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center right;
+
+      @include desktop {
+        object-position: top center;
+      }
+    }
+  }
+
+  .media-xl {
+    display: block;
+    @include desktop {
+      display: none;
+    }
+  }
+
+  .media-xs {
+    display: none;
+    @include desktop {
+      display: block;
+    }
+  }
+
+  .info-block {
+    position: relative;
+    width: 100%;
+    height: auto;
+    padding: 2rem 3rem;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    gap: 1.5rem;
+    font-size: 1.5rem;
+    font-weight: 700;
+
+    background: url("../images/about-block-bg.png") white no-repeat;
+    background-size: cover;
+    background-position: 0 0;
+
+    @include wide-xl {
+      font-size: 1.125rem;
+      padding: 2rem;
+    }
+
+    @include wide {
+      font-size: 1rem;
+      padding: 1rem 2rem;
+      max-width: 506px;
+    }
+
+    @include desktop {
+      max-width: initial;
+      padding: 1rem 1.2rem;
+      justify-content: center;
+    }
+
+    .text {
+      position: relative;
+      display: block;
+      z-index: 1;
+    }
+
+    hr {
+      background: #4e3c33;
+      opacity: 0.8;
+      margin: 0;
+
+      @include desktop {
+        display: none;
+      }
+    }
+
+    .bottom-hr {
+      width: 60%;
+    }
+  }
+  .btn-action {
+    font-size: 1.125rem;
+  }
+}

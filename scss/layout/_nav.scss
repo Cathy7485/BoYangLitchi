@@ -1,0 +1,81 @@
+.nav {
+  width: 100%;
+  background: $secondary;
+  color: white;
+
+  @include desktop {
+    display: none;
+
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 9999;
+  }
+
+  ul {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 0;
+
+    @include wide {
+      padding: 20px 0;
+    }
+
+    @include desktop {
+      flex-direction: column;
+      gap: 16px;
+    }
+  }
+
+  .layout-only {
+    @include desktop {
+      display: none;
+    }
+  }
+
+  .nav-link {
+    display: block;
+    padding: 8px 24px;
+    color: white;
+    font-weight: 700;
+    font-size: 1.5rem;
+    outline: none;
+    text-align: center;
+
+    &:hover {
+      background: $accent-brown;
+      color: $primary;
+    }
+
+    &.transparent {
+      color: transparent;
+      pointer-events: none;
+
+      &:hover {
+        background: transparent;
+      }
+    }
+
+    @include wide {
+      font-size: 1.25rem;
+      padding: 8px 12px;
+    }
+  }
+}
+
+.nav-toggle {
+  display: none;
+  background: url(../images/nav-toggle.png) no-repeat center / contain;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+
+  @include desktop {
+    display: inline-block;
+  }
+}

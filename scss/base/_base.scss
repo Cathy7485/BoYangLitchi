@@ -1,0 +1,12 @@
+body {
+  font-family: "Noto Serif TC", sans-serif;
+  font-size: 1.125rem;
+  color: $accent-text;
+  background: url(../images/block-bg.png) $white no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+* {
+  word-break: break-all;
+}

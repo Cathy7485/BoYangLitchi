@@ -1,0 +1,65 @@
+@mixin maxLine($line) {
+  display: -webkit-box;
+  -webkit-line-clamp: $line;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+@mixin marginTop($multiple) {
+  margin-top: calc($multiple * 8px);
+}
+
+@mixin marginBottom($multiple) {
+  margin-bottom: calc($multiple * 8px);
+}
+
+@mixin buttonStyle($bgColor, $color, $borderColor) {
+  display: inline-block;
+  width: 100%;
+  background: $bgColor;
+  color: $color;
+  font-weight: 700;
+  font-size: 1.25rem;
+  text-align: center;
+  padding: 0.875rem;
+  border: solid 1px $borderColor;
+  border-radius: 0;
+  line-height: 1;
+  transition: all 0.3s;
+
+  &:hover {
+    background: scale-color($bgColor, $lightness: 12%);
+    color: $black;
+    transition: all 0.3s;
+  }
+}
+
+@mixin countComponent($height) {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: $height;
+
+  .count-btn {
+    width: $height;
+    line-height: $height;
+
+    &.disabled {
+      cursor: not-allowed;
+      background: $gray-400;
+      color: $gray-500;
+
+      &:hover {
+        color: $gray-500;
+        background: $gray-400;
+      }
+    }
+  }
+
+  .form-control {
+    text-align: center;
+    height: 100%;
+    flex: 1;
+  }
+}

@@ -1,0 +1,187 @@
+.w-10 {
+  width: 10%;
+}
+
+.w-15 {
+  width: 15%;
+}
+
+.w-20 {
+  width: 20%;
+}
+
+.w-25 {
+  width: 25%;
+}
+
+.w-30 {
+  width: 30%;
+}
+
+.w-40 {
+  width: 40%;
+}
+
+.w-50 {
+  width: 50%;
+}
+
+.w-55 {
+  width: 55%;
+}
+
+.w-60 {
+  width: 60%;
+}
+
+.w-70 {
+  width: 70%;
+}
+
+.w-80 {
+  width: 80%;
+}
+
+.w-90 {
+  width: 90%;
+}
+
+.w-100 {
+  width: 100%;
+}
+
+.bg-primary {
+  background: $primary !important;
+  color: $white;
+}
+
+h4 {
+  font-weight: 600;
+}
+
+.ellipsis {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.word-nowrap {
+  white-space: nowrap;
+}
+
+.text-primary {
+  color: $primary !important;
+}
+
+.text-secondary {
+  color: $secondary !important;
+}
+
+.text-danger {
+  color: $accent-red !important;
+}
+
+.text-gray {
+  color: $gray-400 !important;
+}
+
+.mt-x1 {
+  @include marginTop(1);
+}
+
+.mt-x2 {
+  @include marginTop(2);
+}
+
+.mt-x3 {
+  @include marginTop(3);
+}
+
+.mt-x4 {
+  @include marginTop(4);
+}
+
+.mt-x5 {
+  @include marginTop(5);
+}
+
+.mt-x5 {
+  @include marginTop(5);
+}
+
+.mt-x6 {
+  @include marginTop(6);
+}
+
+.mt-x7 {
+  @include marginTop(7);
+}
+
+.mt-x8 {
+  @include marginTop(8);
+}
+
+.mt-x9 {
+  @include marginTop(9);
+}
+
+.mt-x10 {
+  @include marginTop(10);
+}
+
+.mt-x11 {
+  @include marginTop(11);
+}
+
+.mt-x12 {
+  @include marginTop(12);
+}
+
+// -----
+.mb-x2 {
+  @include marginBottom(2);
+}
+
+.mb-x3 {
+  @include marginBottom(3);
+}
+
+.mb-x4 {
+  @include marginBottom(4);
+}
+
+.mb-x5 {
+  @include marginBottom(5);
+}
+
+.mb-x5 {
+  @include marginBottom(5);
+}
+
+.mb-x6 {
+  @include marginBottom(6);
+}
+
+.mb-x7 {
+  @include marginBottom(7);
+}
+
+.mb-x8 {
+  @include marginBottom(8);
+}
+
+.mb-x9 {
+  @include marginBottom(9);
+}
+
+.mb-x10 {
+  @include marginBottom(10);
+}
+
+.mb-x11 {
+  @include marginBottom(11);
+}
+
+.mb-x12 {
+  @include marginBottom(12);
+}

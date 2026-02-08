@@ -1,0 +1,69 @@
+.table-rwd {
+  &.column {
+    @include desktop {
+      tr {
+        display: block;
+        width: 100%;
+      }
+
+      td {
+        padding-left: 86px;
+
+        &:last-child {
+          padding-left: 0;
+        }
+      }
+    }
+  }
+
+  thead {
+    @include desktop {
+      display: none;
+    }
+  }
+
+  tbody {
+    td:first-child {
+      @include desktop {
+        display: none;
+      }
+    }
+
+    tr {
+      margin-bottom: 10px;
+
+      @include desktop {
+        display: inline-block;
+        width: 50%;
+      }
+    }
+  }
+
+  td {
+    position: relative;
+
+    @include desktop {
+      display: block;
+      border: none;
+      border-bottom: 1px solid #eee;
+      position: relative;
+      padding-left: 70px;
+      white-space: normal;
+      text-align: left;
+
+      &:before {
+        content: attr(data-title);
+        position: absolute;
+        top: 50%;
+        left: 6px;
+        transform: translateY(-50%);
+        width: 80px;
+        white-space: nowrap;
+        text-align: left;
+        font-weight: bold;
+        color: #1a1a1a;
+      }
+    }
+
+  }
+}

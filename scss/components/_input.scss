@@ -1,0 +1,78 @@
+.form-control {
+  padding: 15px;
+  border-radius: 0;
+
+  &.style-sm {
+    padding: 4px;
+    border-radius: 3px;
+  }
+}
+
+.form-select {
+  padding: 15px;
+  border-radius: 0;
+
+  &.style-sm {
+    padding: 4px;
+    border-radius: 3px;
+  }
+}
+
+.select-block {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+
+  @include desktop {
+    flex-wrap: wrap;
+    margin-bottom: 0;
+  }
+
+  input {
+    margin-right: 4px;
+
+    @include desktop {
+      margin-bottom: 8px;
+    }
+  }
+
+  .address-select {
+    @include tablet-landscape {
+      margin-bottom: 8px;
+    }
+  }
+}
+
+.birth-select {
+  display: flex;
+  align-items: center;
+  width: calc((100% - 16px) / 4);
+
+  @include desktop {
+    margin-bottom: 8px;
+  }
+
+  @include tablet-landscape {
+    width: 100%;
+  }
+}
+
+.address-select {
+  display: flex;
+  align-items: center;
+  width: calc((100% - 8px) / 2);
+
+  @include tablet-landscape {
+    width: 100%;
+  }
+}
+
+.address-input {
+  width: 100%;
+  margin-top: 8px;
+
+  @include tablet-landscape {
+    margin-top: 0;
+  }
+}
