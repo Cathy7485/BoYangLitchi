@@ -12,12 +12,6 @@
     flex-direction: row-reverse;
     padding: 0 0.5rem;
   }
-
-  .container {
-    @include desktop {
-      margin: 0;
-    }
-  }
 }
 
 .top-list {
