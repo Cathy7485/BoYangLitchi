@@ -7,7 +7,7 @@
   <meta name='keywords' content='大樹柏揚荔之緣' />
   <meta name='description' content='大樹柏揚荔之緣' />
   <meta name='author' content='大樹柏揚荔之緣' />
-  <link href='favicon.ico' rel='shortcut icon' type='image/x-icon' />
+  <link href="favicon.ico?v=1" rel="icon" type="image/x-icon" />
   <meta name='viewport' content='width=device-width, initial-scale=1' />
   <meta name='robots' content='all' />
   <meta name='spiders' content='all' />
@@ -126,12 +126,15 @@
     <a href="index.html" class="back-btn mt-5" title="回首頁">回首頁</a>
   </main>
 
+
+  <!-- 懸浮選單 -->
   <section class="side-menu">
-    <a href="/cart.html" class="menu-item cart" title="購物車">
+    <div class="menu-item cart" data-bs-toggle="offcanvas" data-bs-target="#offcanvasRight"
+      aria-controls="offcanvasRight">
       <div class="icon-cart">
         <img src="images/shopping-cart.svg" alt="購物車圖示" />
       </div>
-    </a>
+    </div>
     <a href="#" target="_blank" class="menu-item line" title="LINE 官方">
       <i class="icon-line">
         <img src="images/line.svg" alt="LINE圖示" />
@@ -141,6 +144,80 @@
       <i class="icon-top"><img src="images/go-top.png" alt="" /></i>
     </a>
   </section>
+
+  <!-- 購物車內容，右側側邊攔 -->
+  <section class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasRight" aria-labelledby="offcanvasRightLabel">
+    <div class="offcanvas-header">
+      <div class="cart-header">
+      </div>
+      <h5 class="offcanvas-title" id="offcanvasRightLabel">
+        購物清單(<span class="cart-count">1</span>)
+      </h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body cart-content product-list">
+
+      <ul class="cart-items">
+        <li class="item">
+          <div class="product-img">
+            <img src="images/product01.jpg" alt="產品圖片">
+          </div>
+
+          <div class="product-info-wrapper">
+            <div class="product-title">大樹玉荷包【 頂級禮盒 】</div>
+            <div class="sort">五斤</div>
+
+            <div class="price-and-control">
+              <select class="qty-select">
+                <option value="1">1</option>
+                <option value="2" selected>2</option>
+                <option value="3">3</option>
+              </select>
+
+              <div class="price-block">
+                <div class="original-price">NT$2200</div>
+                <div class="sale-price">NT$1200</div>
+              </div>
+
+              <button class="delete-btn">✕ 刪除</button>
+            </div>
+          </div>
+        </li>
+
+        <li class="item">
+          <div class="product-img">
+            <img src="images/product02.jpg" alt="產品圖片">
+          </div>
+
+          <div class="product-info-wrapper">
+            <div class="product-title">大樹玉荷包【 特級禮盒 】</div>
+            <div class="sort">五斤</div>
+
+            <div class="price-and-control">
+              <select class="qty-select">
+                <option value="1" selected>1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+              </select>
+
+              <div class="price-block">
+                <div class="original-price">NT$2000</div>
+                <div class="sale-price">NT$1000</div>
+              </div>
+
+              <button class="delete-btn">✕ 刪除</button>
+            </div>
+          </div>
+        </li>
+      </ul>
+
+      <div class="cart-footer">
+        <div class="subtotal">小計：<span class="total-price">120</span></div>
+        <button class="btn-checkout">前往結帳</button>
+      </div>
+    </div>
+  </section>
+
   <footer class="footer">
     <div class="container d-flex justify-content-between align-items-center mb-5">
       <div class="footer-left">
@@ -186,8 +263,10 @@
   <script src='js/bootstrap.js'></script>
   <script src='js/swiper-bundle.js'></script>
   <script src='js/swiper.js'></script>
+  <script src="js/sweetalert2.all.min.js"></script>
   <script src='js/nav-collapse.js'></script>
   <script src='js/go-top.js'></script>
+  <script src="js/cart.js"></script>
 </body>
 
 </html>

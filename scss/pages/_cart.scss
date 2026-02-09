@@ -1,211 +1,136 @@
-// .cart-step {
-//   width: calc(100% - 500px);
-//   display: flex;
-//   justify-content: space-between;
-//   align-items: center;
-//   margin: 0 auto;
+.cart-content {
+  ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+  }
 
-//   @include wide {
-//     width: calc(100% - 200px);
-//   }
+  .product-title {
+    font-size: 1.125rem;
+  }
 
-//   @include tablet-landscape {
-//     width: calc(100% - 100px);
-//   }
+  .sale-price {
+    font-size: 1.125rem;
+  }
 
-//   @include tablet-portrait {
-//     width: calc(100% - 10px);
-//   }
+  .cart-items {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
 
-//   .step-item {
-//     position: relative;
-//     text-align: center;
+    .item {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+  }
 
-//   }
+  /* 容器基本設定 */
+  .product-list ul {
+    list-style: none;
+    padding: 0;
+  }
 
-//   .step-dec {
-//     background: url(../images/cart-item-dec.png) no-repeat;
-//     background-size: contain;
-//     width: 24px;
-//     height: 10px;
-//   }
+  /* 每一列產品的佈局 */
+  .product-list li {
+    display: flex;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+    align-items: flex-start;
+  }
 
-//   .circle {
-//     position: relative;
-//     display: block;
-//     padding: 80px;
-//     border-radius: 50%;
-//     border: solid 1px $primary;
-//     margin-bottom: 16px;
+  /* 圖片樣式 */
+  .product-img {
+    width: 96px;
+    height: 96px;
+    flex-shrink: 0;
+  }
+  .product-img img {
+    width: 100%;
+    object-fit: cover;
+  }
 
-//     @include desktop {
-//       padding: 56px;
-//     }
+  /* 右側資訊區塊 */
+  .product-info-wrapper {
+    flex-grow: 1;
+  }
 
-//     @include tablet-portrait {
-//       padding: 52px;
-//     }
+  .product-title {
+    font-size: 1.125rem;
+    margin-bottom: 0.5rem;
+    color: #333;
+  }
 
-//     &.active {
-//       background: $primary;
-//     }
+  .sort {
+    font-size: 0.9rem;
+    color: #888;
+    margin-bottom: 10px;
+  }
 
-//     img {
-//       position: absolute;
-//       top: 50%;
-//       left: 50%;
-//       transform: translate(-50%, -50%);
-//     }
-//   }
-// }
+  /* 數量與價格那一橫列 */
+  .price-and-control {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* 讓價格靠左，垃圾桶靠右 */
+  }
 
-// .cart-content-bg {
-//   background: $white;
-//   padding: 32px 24px;
-//   box-shadow: 5px 5px 5px 5px rgba(0, 0, 0, 0.1);
+  .qty-select {
+    padding: 2px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
 
-//   .title {
-//     font-weight: 600;
-//     font-size: 20px;
-//     color: $primary;
-//   }
+  .original-price {
+    font-size: 0.85rem;
+    text-decoration: line-through;
+    color: $gray-500;
+  }
 
-//   .text-end {
-//     color: #AFAFAF;
-//   }
+  .sale-price {
+    font-weight: 700;
+    color: $accent-darkBrown;
+  }
 
-//   .list-block {
-//     border: solid 1px $gray-300;
-//     padding: 24px 16px;
+  .delete-btn {
+    background: none;
+    border: none;
+    color: $gray-500;
+    cursor: pointer;
+    font-size: 18px;
+    transition: all 0.3s;
 
-//     .table-title {
-//       margin-bottom: 16px;
-//     }
+    &:hover {
+      background-color: $accent-red;
+      color: white;
+    }
+  }
 
-//     table {
-//       width: 100%;
-//     }
+  /* 底部結帳區塊 */
+  .cart-footer {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    border-top: 1px solid #eee;
+  }
 
-//     th {
-//       padding: 8px 24px;
-//     }
+  // 小計
+  .subtotal {
+    flex: 1;
+    text-align: center;
+    padding: 15px;
+    background: #fff;
+  }
 
-//     td {
-//       padding: 13px 24px;
-//     }
-
-//     .list-title {
-//       margin: 0 0 0 8px;
-//     }
-
-//     .addon-product-count {
-//       @include countComponent(36px);
-//       max-width: 200px;
-//       min-width: 140px;
-//       margin: 0 auto;
-//     }
-//   }
-
-//   .finish-title {
-//     display: block;
-//     text-align: center;
-//     font-weight: bold;
-//     font-size: 20px;
-//     font-weight: 600;
-//     margin-top: 32px;
-//     margin-bottom: 32px;
-//   }
-
-//   .finish-block {
-//     max-width: calc(100% - 64px);
-//     margin: 0 auto 32px;
-
-//     @include tablet-landscape {
-//       max-width: 100%;
-//     }
-
-//     ul {
-//       list-style: none;
-//       line-height: 40px;
-//       padding-left: 0;
-//       margin-bottom: 0;
-//     }
-//   }
-// }
-
-// .addon-promotions {
-//   background: #F8F8F8;
-//   border: solid 1px $gray-200;
-//   border-top: none;
-
-//   .header {
-//     padding: 8px;
-//     text-align: center;
-//     background: $primary url(../images/plus-icon.png) no-repeat;
-//     background-position: 16px center;
-//     color: $white;
-//   }
-
-//   .addon-item {
-//     display: flex;
-//     align-items: center;
-//     height: 100%;
-//     background: #F1F1F1;
-//     border: solid 1px #E0E0E0;
-//     padding: 14px;
-
-//     .img-box {
-//       width: 148px;
-//       height: 148px;
-//       margin-left: 16px;
-
-//       img {
-//         width: 100%;
-//         height: 100%;
-//         object-fit: cover;
-//       }
-//     }
-
-//     .right {
-//       flex: 1;
-//       margin-left: 16px;
-//       color: $primary;
-//       height: 100%;
-//       display: flex;
-//       flex-direction: column;
-//     }
-
-//     .product-compony {
-//       font-size: 15px;
-//       margin-bottom: 4px;
-//     }
-
-//     .product-price {
-//       margin-top: auto;
-//       margin-bottom: 8px;
-//     }
-
-//     .addon-product-count {
-//       @include countComponent(36px);
-//     }
-//   }
-// }
-
-// .cart-total-num {
-//   font-size: 20px;
-//   font-weight: 600;
-//   color: $primary;
-// }
-
-// .cart-total-price {
-//   text-align: end;
-//   font-size: 20px;
-//   font-weight: 600;
-//   color: $primary;
-
-//   .price {
-//     display: inline-block;
-//     color: $accent-red;
-//     margin: 0 40px;
-//   }
-// }
+  .btn-checkout {
+    flex: 1;
+    background: $primary;
+    color: white;
+    font-weight: 700;
+    border: none;
+    padding: 15px;
+    cursor: pointer;
+  }
+}

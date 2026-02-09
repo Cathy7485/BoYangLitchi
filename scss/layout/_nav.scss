@@ -61,6 +61,10 @@
       }
     }
 
+    &.active {
+      background: #af7314;
+    }
+
     @include wide {
       font-size: 1.25rem;
       padding: 8px 12px;
