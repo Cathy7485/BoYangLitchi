@@ -23,14 +23,13 @@
 @import "./layout/footer";
 @import "./layout/nav";
 @import "./layout/sidebar";
+@import "./layout/breadcrumb";
 // pages
 @import "./pages/index";
 @import "./pages/search";
 @import "./pages/content";
-@import "./pages/products";
-@import "./pages/activity";
-@import "./pages/album";
-@import "./pages/register";
+@import "./pages/article";
+@import "./pages/order";
 @import "./pages/cart";
 @import "./pages/member";
 @import "./pages/products";

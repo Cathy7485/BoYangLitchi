@@ -8,13 +8,6 @@
   display: flex;
   flex-direction: column;
   gap: 7.5rem;
-
-  @include tablet-landscape {
-    width: calc(100% - 3rem);
-    justify-content: center;
-    align-items: center;
-    margin: 0 auto;
-  }
 }
 
 .about-block {

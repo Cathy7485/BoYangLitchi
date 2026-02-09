@@ -43,9 +43,14 @@
     }
   }
 
-  .product-title {
+  .product-title,
+  .article-title {
     font-size: 1.5rem;
     font-weight: 900;
+    width: 100%;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis; /* 省略號 ... */
   }
 
   .info-box {

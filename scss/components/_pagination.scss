@@ -1,5 +1,5 @@
 .pagination {
-  margin-top: 80px;
+  margin-top: 5rem;
   justify-content: center;
   align-items: center;
 
@@ -10,20 +10,39 @@
     align-items: center;
   }
 
-  a {
+  .page-item {
+    &.active {
+      .link-item {
+        background: $primary;
+        color: $white;
+        pointer-events: none;
+      }
+    }
+
+    &.hide {
+      display: none;
+    }
+
+    .prev,
+    .next {
+      background: url("../images/page-icon.png") no-repeat white;
+      background-position: center;
+    }
+  }
+
+  .link-item {
     display: flex;
     justify-content: center;
     align-items: center;
     width: 48px;
     height: 48px;
     font-weight: bold;
-    border: solid 1px $gray-200;
     background: $white;
     color: $gray-400;
 
-    &.active {
-      background: $primary;
-      color: $white;
+    &:hover {
+      background-color: $gray-300;
+      color: $gray-500;
     }
   }
 

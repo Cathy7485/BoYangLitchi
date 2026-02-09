@@ -6,4 +6,26 @@
   @include desktop {
     padding: 48px 0;
   }
+
+  @include tablet-landscape {
+    width: calc(100% - 3rem);
+    justify-content: center;
+    margin: 0 auto;
+  }
+}
+
+.page-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+
+  @include desktop {
+    padding-bottom: 5rem;
+  }
+}
+
+.article-block {
+  img {
+    max-width: 100%;
+  }
 }
