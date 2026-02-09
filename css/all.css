@@ -448,6 +448,9 @@ body {
   background: url("../images/page-icon.png") no-repeat white;
   background-position: center;
 }
+.pagination .page-item .prev {
+  transform: scaleX(-1);
+}
 .pagination .link-item {
   display: flex;
   justify-content: center;
@@ -1793,6 +1796,34 @@ body {
   background: #f8f8f8;
   color: #00373a;
   font-weight: 500;
+}
+
+.tab-buttons {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.product-content {
+  display: none;
+}
+.product-content.active {
+  display: flex;
+}
+
+.product-block .filter-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+.product-block .product-content {
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.product-content-title {
+  font-size: 2.25rem;
+  font-weight: 700;
 }
 
 .gray-bg {

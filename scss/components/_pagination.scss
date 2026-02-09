@@ -28,6 +28,10 @@
       background: url("../images/page-icon.png") no-repeat white;
       background-position: center;
     }
+
+    .prev {
+      transform: scaleX(-1);
+    }
   }
 
   .link-item {
