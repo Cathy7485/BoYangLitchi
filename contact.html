@@ -8,6 +8,7 @@
   <meta name='description' content='大樹柏揚荔之緣' />
   <meta name='author' content='大樹柏揚荔之緣' />
   <link href="favicon.ico?v=1" rel="icon" type="image/x-icon" />
+
   <meta name='viewport' content='width=device-width, initial-scale=1' />
   <meta name='robots' content='all' />
   <meta name='spiders' content='all' />
@@ -20,16 +21,294 @@
 </head>
 
 <body>
-  聯絡我們
-</body>
+  <header class='header'>
+    <div class='container'>
+      <ul class='top-list'>
+        <li>
+          <a href='member.html' class='top-btn' title='會員中心'>
+            <img src='images/user-alt.svg' alt='user-icon' />
+            <span class='btn-text'>會員中心</span>
+          </a>
+        </li>
+        <li>
+          <a href='cart.html' class='top-btn cart-btn' title='購物車'>
+            <img src='images/shopping-cart.svg' alt='cart-icon' />
+            <span class='btn-text'>購物車</span>
+            <span class='count'>(0)</span>
+          </a>
+        </li>
+        <li>
+          <div class='nav-toggle'></div>
+        </li>
+      </ul>
+    </div>
+    <div class='logo-container'>
+      <a href='index.html' class='logo'>
+        <img src='images/header-logo.png' alt='logo' />
+      </a>
+    </div>
+    <div class='nav'>
+      <div class='container'>
+        <ul class='inner'>
+          <li class='nav-item'>
+            <a class='nav-link' href='about-us.html' title='關於我們'>關於我們</a>
+          </li>
+          <li class='nav-item'>
+            <a class='nav-link' href='article.html' title='果園日常'>果園日常</a>
+          </li>
+          <li class='nav-item'>
+            <a class='nav-link' href='products.html' title='商品一覽'>商品一覽</a>
+          </li>
+          <li class='nav-item layout-only'>
+            <a class='nav-link transparent' href='#' title='排版用'>排版用的</a>
+          </li>
+          <li class='nav-item'>
+            <a class='nav-link' href='contact.html' title='聯絡我們'>聯絡我們</a>
+          </li>
+          <li class='nav-item'>
+            <a class='nav-link' href='faq.html' title='常見問題'>常見問題 </a>
+          </li>
+          <li class='nav-item'>
+            <a class='nav-link' href='orders.html' title='訂單查詢'>訂單查詢</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </header>
 
-<script src='js/bootstrap.js'></script>
-<script src='js/swiper-bundle.js'></script>
-<script src='js/swiper.js'></script>
-<script src="js/sweetalert2.all.min.js"></script>
-<script src='js/nav-collapse.js'></script>
-<script src='js/go-top.js'></script>
-<script src="js/cart.js"></script>
+  <div class="page-banner">
+    <img src="images/page-banner.jpg" alt="內頁banner圖片">
+    <div class="page-title">聯絡我們</div>
+  </div>
+
+  <main class="content container page-content">
+    <section class="breadcrumb-block">
+      <ul class="container">
+        <li><a href="index.html">首頁</a> > </li>
+        <li>聯絡我們 </li>
+      </ul>
+    </section>
+
+    <section class="contact-block">
+      <div class="text-end text-danger">標示*為必填欄位</div>
+
+      <div class="form-input">
+        <label class="form-label" for="subject">問題標題<span class="is-required">*</span></label>
+        <input type="text" id="subject" name="subject" placeholder="請輸入問題簡述">
+      </div>
+
+      <div class="form-input">
+        <label class="form-label" for="name">聯絡姓名<span class="is-required">*</span></label>
+        <input type="text" id="name" name="name" placeholder="請輸入姓名">
+      </div>
+
+      <div class="form-input">
+        <label class="form-label" for="phone">聯絡電話<span class="is-required">*</span></label>
+        <input type="tel" id="phone" name="phone" placeholder="0912-345-678">
+      </div>
+
+      <div class="form-input">
+        <label class="form-label" for="email">聯絡信箱</label>
+        <input type="email" id="email" name="email" placeholder="example@domain.com">
+      </div>
+
+      <div class="form-input">
+        <label class="form-label" for="content">內容<span class="is-required">*</span></label>
+        <textarea id="content" name="content" placeholder="請詳細描述您的問題..." rows="5"></textarea>
+      </div>
+
+      <div class="form-input">
+        <label class="form-label" for="code">驗證碼</label>
+        <input type="text" id="code" name="code" placeholder="請輸入驗證碼">
+        <div class="code-block">
+          <img src="images/code.jpg" alt="驗證碼">
+        </div>
+      </div>
+
+      <div class="btns-block">
+        <a href="index.html" class="btn-outline-primary" title="回首頁">回首頁</a>
+        <button type="button" class="btn-primary">送出</button>
+      </div>
+    </section>
+
+    <section class="location-info">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d58887.65988954133!2d120.38173201160289!3d22.710440552305187!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x346e10da936fe8f5%3A0x4fbddaead02be4db!2zODQw6auY6ZuE5biC5aSn5qi55Y2A!5e0!3m2!1szh-TW!2stw!4v1770689141356!5m2!1szh-TW!2stw"
+        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+      <div class="info">
+        <div class="location-title">柏揚荔之緣</div>
+        <ul>
+          <li>聯絡地址：高雄市大樹區</li>
+          <li>
+            聯絡電話：<a href="tel:+886-9-86535272" class="text-decoration-underline">0986535272</a>
+          </li>
+          <li>
+            聯絡信箱：<a href="mailto:hbcagri100@gmail.com" class="text-decoration-underline">hbcagri100@gmail.com</a>
+          </li>
+        </ul>
+        <ul class="social-media-list">
+          <li>
+            <a href="#" class="media-btn" title="線上諮詢">
+              <img src="images/line-g.svg" alt="line-icon" />
+              線上諮詢
+            </a>
+          </li>
+          <li>
+            <a href="#" class="media-btn" title="粉絲專業">
+              <img src="images/facebook-g.svg" alt="facebook-icon" />
+              粉絲專業
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+
+  <!-- 懸浮選單 -->
+  <section class="side-menu">
+    <div class="menu-item cart" data-bs-toggle="offcanvas" data-bs-target="#offcanvasRight"
+      aria-controls="offcanvasRight">
+      <div class="icon-cart">
+        <img src="images/shopping-cart.svg" alt="購物車圖示" />
+      </div>
+    </div>
+    <a href="#" target="_blank" class="menu-item line" title="LINE 官方">
+      <i class="icon-line">
+        <img src="images/line.svg" alt="LINE圖示" />
+      </i>
+    </a>
+    <a href="javascript:void(0)" class="menu-item top goTopBtn" title="回到頂端">
+      <i class="icon-top"><img src="images/go-top.png" alt="" /></i>
+    </a>
+  </section>
+
+  <!-- 購物車內容，右側側邊攔 -->
+  <section class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasRight" aria-labelledby="offcanvasRightLabel">
+    <div class="offcanvas-header">
+      <div class="cart-header">
+      </div>
+      <h5 class="offcanvas-title" id="offcanvasRightLabel">
+        購物清單(<span class="cart-count">1</span>)
+      </h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body cart-content product-list">
+
+      <ul class="cart-items">
+        <li class="item">
+          <div class="product-img">
+            <img src="images/product01.jpg" alt="產品圖片">
+          </div>
+
+          <div class="product-info-wrapper">
+            <div class="product-title">大樹玉荷包【 頂級禮盒 】</div>
+            <div class="sort">五斤</div>
+
+            <div class="price-and-control">
+              <select class="qty-select">
+                <option value="1">1</option>
+                <option value="2" selected>2</option>
+                <option value="3">3</option>
+              </select>
+
+              <div class="price-block">
+                <div class="original-price">NT$2200</div>
+                <div class="sale-price">NT$1200</div>
+              </div>
+
+              <button class="delete-btn">✕ 刪除</button>
+            </div>
+          </div>
+        </li>
+
+        <li class="item">
+          <div class="product-img">
+            <img src="images/product02.jpg" alt="產品圖片">
+          </div>
+
+          <div class="product-info-wrapper">
+            <div class="product-title">大樹玉荷包【 特級禮盒 】</div>
+            <div class="sort">五斤</div>
+
+            <div class="price-and-control">
+              <select class="qty-select">
+                <option value="1" selected>1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+              </select>
+
+              <div class="price-block">
+                <div class="original-price">NT$2000</div>
+                <div class="sale-price">NT$1000</div>
+              </div>
+
+              <button class="delete-btn">✕ 刪除</button>
+            </div>
+          </div>
+        </li>
+      </ul>
+
+      <div class="cart-footer">
+        <div class="subtotal">小計：<span class="total-price">120</span></div>
+        <button class="btn-checkout">前往結帳</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container d-flex justify-content-between align-items-center mb-5">
+      <div class="footer-left">
+        <div class="footer-logo">
+          <img src="images/footer-logo_w.png" alt="footer-logo" />
+        </div>
+        <ul class="social-media-list">
+          <li>
+            <a href="#" class="media-btn" title="線上諮詢">
+              <img src="images/line.svg" alt="line-icon" />
+              線上諮詢
+            </a>
+          </li>
+          <li>
+            <a href="#" class="media-btn" title="粉絲專業">
+              <img src="images/facebook.svg" alt="facebook-icon" />
+              粉絲專業
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <ul class="footer-right">
+        <li>聯絡地址：高雄市大樹區</li>
+        <li>
+          聯絡電話：<a href="tel:+886-9-86535272" class="text-decoration-underline">0986535272</a>
+        </li>
+        <li>
+          聯絡信箱：<a href="mailto:hbcagri100@gmail.com" class="text-decoration-underline">hbcagri100@gmail.com</a>
+        </li>
+        <li>
+          <a href="privacy-policy.html" title="網站隱私權宣告">網站隱私權宣告</a>
+          <span class="px-2">|</span>
+          <a href="terms.html" title="使用條款">使用條款</a>
+        </li>
+      </ul>
+    </div>
+    <div class="container">
+      <div class="copyright">Copyright 2026 © 柏揚荔之緣</div>
+    </div>
+  </footer>
+
+  <script src='js/bootstrap.js'></script>
+  <script src='js/swiper-bundle.js'></script>
+  <script src='js/swiper.js'></script>
+  <script src='js/nav-collapse.js'></script>
+  <script src="js/sweetalert2.all.min.js"></script>
+  <script src="js/products-tab.js"></script>
+  <script src="js/pagination.js"></script>
+  <script src='js/go-top.js'></script>
+  <script src="js/cart.js"></script>
 </body>
 
 </html>

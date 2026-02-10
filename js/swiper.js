@@ -40,7 +40,6 @@ const albumSwiper = new Swiper(".album-swiper", {
   },
 });
 
-
 const eventSwiper = new Swiper(".event-swiper", {
   loop: true,
   navigation: {
@@ -77,6 +76,62 @@ const eventSwiper = new Swiper(".event-swiper", {
     1800: {
       slidesPerView: 4,
       spaceBetween: 16,
-    }
+    },
+  },
+});
+
+// 商品內頁
+//小圖
+const productsSwiper = new Swiper(".productsSwiper", {
+  loop: true,
+  spaceBetween: 10,
+  slidesPerView: 4,
+  freeMode: true,
+  watchSlidesProgress: true,
+});
+
+// 大圖
+const productsSwiper2 = new Swiper(".productsSwiper2", {
+  loop: true,
+  spaceBetween: 10,
+  thumbs: {
+    swiper: productsSwiper,
+  },
+});
+
+// 商品推薦
+const relatedProductsSwiper = new Swiper(".recommendation-products-swiper", {
+  loop: true,
+  slidesPerView: 3,
+  spaceBetween: 16,
+  pagination: {
+    el: ".recommendation .swiper-pagination",
+    clickable: true,
+  },
+  navigation: {
+    nextEl: ".recommendation .swiper-button-next",
+    prevEl: ".recommendation .swiper-button-prev",
+  },
+  breakpoints: {
+    320: {
+      slidesPerView: 1,
+      spaceBetween: 16,
+    },
+    640: {
+      slidesPerView: 1,
+      spaceBetween: 8,
+    },
+    768: {
+      slidesPerView: 2,
+      spaceBetween: 8,
+    },
+    1200: {
+      slidesPerView: 3,
+      spaceBetween: 16,
+    },
+    1400: {
+      slidesPerView: 3,
+      spaceBetween: 16,
+    },
   },
 });

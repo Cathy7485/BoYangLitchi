@@ -8,6 +8,7 @@
   <meta name='description' content='大樹柏揚荔之緣' />
   <meta name='author' content='大樹柏揚荔之緣' />
   <link href="favicon.ico?v=1" rel="icon" type="image/x-icon" />
+
   <meta name='viewport' content='width=device-width, initial-scale=1' />
   <meta name='robots' content='all' />
   <meta name='spiders' content='all' />
@@ -20,16 +21,386 @@
 </head>
 
 <body>
+  <header class='header'>
+    <div class='container'>
+      <ul class='top-list'>
+        <li>
+          <a href='member.html' class='top-btn' title='會員中心'>
+            <img src='images/user-alt.svg' alt='user-icon' />
+            <span class='btn-text'>會員中心</span>
+          </a>
+        </li>
+        <li>
+          <a href='cart.html' class='top-btn cart-btn' title='購物車'>
+            <img src='images/shopping-cart.svg' alt='cart-icon' />
+            <span class='btn-text'>購物車</span>
+            <span class='count'>(0)</span>
+          </a>
+        </li>
+        <li>
+          <div class='nav-toggle'></div>
+        </li>
+      </ul>
+    </div>
+    <div class='logo-container'>
+      <a href='index.html' class='logo'>
+        <img src='images/header-logo.png' alt='logo' />
+      </a>
+    </div>
+    <div class='nav'>
+      <div class='container'>
+        <ul class='inner'>
+          <li class='nav-item'>
+            <a class='nav-link' href='about-us.html' title='關於我們'>關於我們</a>
+          </li>
+          <li class='nav-item'>
+            <a class='nav-link' href='article.html' title='果園日常'>果園日常</a>
+          </li>
+          <li class='nav-item'>
+            <a class='nav-link' href='products.html' title='商品一覽'>商品一覽</a>
+          </li>
+          <li class='nav-item layout-only'>
+            <a class='nav-link transparent' href='#' title='排版用'>排版用的</a>
+          </li>
+          <li class='nav-item'>
+            <a class='nav-link' href='contact.html' title='聯絡我們'>聯絡我們</a>
+          </li>
+          <li class='nav-item'>
+            <a class='nav-link' href='faq.html' title='常見問題'>常見問題 </a>
+          </li>
+          <li class='nav-item'>
+            <a class='nav-link' href='orders.html' title='訂單查詢'>訂單查詢</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </header>
 
-</body>
+  <div class="page-banner">
+    <img src="images/page-banner.jpg" alt="內頁banner圖片">
+    <div class="page-title">商品介紹</div>
+  </div>
 
-<script src='js/bootstrap.js'></script>
-<script src='js/swiper-bundle.js'></script>
-<script src='js/swiper.js'></script>
-<script src="js/sweetalert2.all.min.js"></script>
-<script src='js/nav-collapse.js'></script>
-<script src='js/go-top.js'></script>
-<script src="js/cart.js"></script>
+  <main class="content container page-content">
+    <section class="breadcrumb-block">
+      <ul class="container">
+        <li><a href="index.html">首頁</a> > </li>
+        <li><a href="products.html">商品一覽</a> > </li>
+        <li>商品介紹 </li>
+      </ul>
+    </section>
+
+    <section class="product-block">
+      <div class="product-detail">
+        <!-- 左側圖片 -->
+        <div class="photos-block">
+          <div class="swiper productsSwiper2">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <img src="images/product01.jpg" />
+              </div>
+              <div class="swiper-slide">
+                <img src="images/product02.jpg" />
+              </div>
+              <div class="swiper-slide">
+                <img src="images/product03.jpg" />
+              </div>
+            </div>
+          </div>
+          <div thumbsSlider="" class="swiper productsSwiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <img src="images/product01.jpg" />
+              </div>
+              <div class="swiper-slide">
+                <img src="images/product02.jpg" />
+              </div>
+              <div class="swiper-slide">
+                <img src="images/product03.jpg" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 右側商品資訊 -->
+        <div class="info-block">
+          <div class="product-title">大樹玉荷包【頂級禮盒】</div>
+          <div class="sort">規格：五斤</div>
+          <hr />
+          <div class="price-block">
+            <span class="title">價格</span>
+            <div class="prices">
+              <div class="original-price">NT$2200</div>
+              <div class="sale-price">NT$1200</div>
+            </div>
+          </div>
+          <div class="info">
+            <div class="title">商品簡述</div>
+            玉荷包口感清爽微酸，產地直送！精選大樹玉荷包，皮薄籽小、果肉肥厚。咬下瞬間，濃郁果香與清甜汁液在口中炸裂，酸甜比例堪稱完美。季節限定的紅寶石，給您最純粹的沁涼鮮甜
+          </div>
+
+          <div class="product-actions">
+            <div class="quantity-selector">
+              <button type="button" class="quantity-btn btn-minus" id="minus">－</button>
+              <input type="number" class="quantity-input" value="1" min="1" id="quantity">
+              <button type="button" class="quantity-btn btn-plus" id="plus">＋</button>
+            </div>
+
+            <div class="action-buttons">
+              <button type="button" onclick="showCartAlert()" class="btn-outline-primary">加入購物車</button>
+              <a href="cart.html" class="btn-primary" title="立即購買">立即購買</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <hr>
+
+    <section class="product-description">
+      <div class="title">商品介紹</div>
+      <div class="info">
+        <ul>
+          <li>玉荷包口感清爽微酸，產地直送！</li>
+          <li>精選大樹玉荷包，皮薄籽小、果肉肥厚。</li>
+          <li>咬下瞬間，濃郁果香與清甜汁液在口中炸裂，酸甜比例堪稱完美。</li>
+          <li>季節限定的紅寶石，給您最純粹的沁涼鮮甜</li>
+        </ul>
+      </div>
+    </section>
+
+    <a href="javascript:history.back()" class="back-btn" title="回前一頁">回前一頁</a>
+
+    <hr>
+
+    <section class="recommendation">
+      <div class="title">商品推薦</div>
+
+      <div class="product-list recommendation-products">
+        <div class="swiper recommendation-products-swiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div class="product-item">
+                <a href="product-page.html" class="inner" title="商品細節">
+                  <div class="img-box">
+                    <img src="images/product04.jpg" alt="商品一" />
+                  </div>
+                  <div class="product-title">玉荷包蜂蜜 - 家庭號桶裝</div>
+                  <div class="info-box">
+                    <div class="sort">1800克</div>
+                    <div class="price-block">
+                      <div class="original-price">NT$2000</div>
+                      <div class="sale-price">NT$700</div>
+                    </div>
+                  </div>
+                </a>
+                <a onclick="showCartAlert()" class="btn-primary" title="加入購物車">加入購物車</a>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="product-item">
+                <a href="product-page.html" class="inner" title="商品細節">
+                  <div class="img-box">
+                    <img src="images/product05.jpg" alt="商品一" />
+                  </div>
+                  <div class="product-title">玉荷包蜂蜜 - 玻璃罐裝【送禮首選】</div>
+                  <div class="info-box">
+                    <div class="sort">700克</div>
+                    <div class="price-block">
+                      <div class="original-price">NT$1800</div>
+                      <div class="sale-price">NT$500</div>
+                    </div>
+                  </div>
+                </a>
+                <a onclick="showCartAlert()" class="btn-primary" title="加入購物車">加入購物車</a>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="product-item">
+                <a href="product-page.html" class="inner" title="商品細節">
+                  <div class="img-box">
+                    <img src="images/product06.jpg" alt="商品一" />
+                  </div>
+                  <div class="product-title">玉荷包蜂蜜 - 小瓶裝</div>
+                  <div class="info-box">
+                    <div class="sort">350克</div>
+                    <div class="price-block">
+                      <div class="original-price">NT$900</div>
+                      <div class="sale-price">NT$250</div>
+                    </div>
+                  </div>
+                </a>
+                <button type="button" onclick="showCartAlert()" class="btn-primary" title="加入購物車">加入購物車</button>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="product-item">
+                <a href="product-page.html" class="inner" title="商品細節">
+                  <div class="img-box">
+                    <img src="images/product06.jpg" alt="商品一" />
+                  </div>
+                  <div class="product-title">玉荷包蜂蜜 - 小瓶裝</div>
+                  <div class="info-box">
+                    <div class="sort">350克</div>
+                    <div class="price-block">
+                      <div class="original-price">NT$900</div>
+                      <div class="sale-price">NT$250</div>
+                    </div>
+                  </div>
+                </a>
+                <button type="button" onclick="showCartAlert()" class="btn-primary" title="加入購物車">加入購物車</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-pagination"></div>
+    </section>
+  </main>
+
+
+  <!-- 懸浮選單 -->
+  <section class="side-menu">
+    <div class="menu-item cart" data-bs-toggle="offcanvas" data-bs-target="#offcanvasRight"
+      aria-controls="offcanvasRight">
+      <div class="icon-cart">
+        <img src="images/shopping-cart.svg" alt="購物車圖示" />
+      </div>
+    </div>
+    <a href="#" target="_blank" class="menu-item line" title="LINE 官方">
+      <i class="icon-line">
+        <img src="images/line.svg" alt="LINE圖示" />
+      </i>
+    </a>
+    <a href="javascript:void(0)" class="menu-item top goTopBtn" title="回到頂端">
+      <i class="icon-top"><img src="images/go-top.png" alt="" /></i>
+    </a>
+  </section>
+
+  <!-- 購物車內容，右側側邊攔 -->
+  <section class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasRight" aria-labelledby="offcanvasRightLabel">
+    <div class="offcanvas-header">
+      <div class="cart-header">
+      </div>
+      <h5 class="offcanvas-title" id="offcanvasRightLabel">
+        購物清單(<span class="cart-count">1</span>)
+      </h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body cart-content product-list">
+
+      <ul class="cart-items">
+        <li class="item">
+          <div class="product-img">
+            <img src="images/product01.jpg" alt="產品圖片">
+          </div>
+
+          <div class="product-info-wrapper">
+            <div class="product-title">大樹玉荷包【 頂級禮盒 】</div>
+            <div class="sort">五斤</div>
+
+            <div class="price-and-control">
+              <select class="qty-select">
+                <option value="1">1</option>
+                <option value="2" selected>2</option>
+                <option value="3">3</option>
+              </select>
+
+              <div class="price-block">
+                <div class="original-price">NT$2200</div>
+                <div class="sale-price">NT$1200</div>
+              </div>
+
+              <button class="delete-btn">✕ 刪除</button>
+            </div>
+          </div>
+        </li>
+
+        <li class="item">
+          <div class="product-img">
+            <img src="images/product02.jpg" alt="產品圖片">
+          </div>
+
+          <div class="product-info-wrapper">
+            <div class="product-title">大樹玉荷包【 特級禮盒 】</div>
+            <div class="sort">五斤</div>
+
+            <div class="price-and-control">
+              <select class="qty-select">
+                <option value="1" selected>1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+              </select>
+
+              <div class="price-block">
+                <div class="original-price">NT$2000</div>
+                <div class="sale-price">NT$1000</div>
+              </div>
+
+              <button class="delete-btn">✕ 刪除</button>
+            </div>
+          </div>
+        </li>
+      </ul>
+
+      <div class="cart-footer">
+        <div class="subtotal">小計：<span class="total-price">120</span></div>
+        <button class="btn-checkout">前往結帳</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container d-flex justify-content-between align-items-center mb-5">
+      <div class="footer-left">
+        <div class="footer-logo">
+          <img src="images/footer-logo_w.png" alt="footer-logo" />
+        </div>
+        <ul class="social-media-list">
+          <li>
+            <a href="#" class="media-btn" title="線上諮詢">
+              <img src="images/line.svg" alt="line-icon" />
+              線上諮詢
+            </a>
+          </li>
+          <li>
+            <a href="#" class="media-btn" title="粉絲專業">
+              <img src="images/facebook.svg" alt="facebook-icon" />
+              粉絲專業
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <ul class="footer-right">
+        <li>聯絡地址：高雄市大樹區</li>
+        <li>
+          聯絡電話：<a href="tel:+886-9-86535272" class="text-decoration-underline">0986535272</a>
+        </li>
+        <li>
+          聯絡信箱：<a href="mailto:hbcagri100@gmail.com" class="text-decoration-underline">hbcagri100@gmail.com</a>
+        </li>
+        <li>
+          <a href="privacy-policy.html" title="網站隱私權宣告">網站隱私權宣告</a>
+          <span class="px-2">|</span>
+          <a href="terms.html" title="使用條款">使用條款</a>
+        </li>
+      </ul>
+    </div>
+    <div class="container">
+      <div class="copyright">Copyright 2026 © 柏揚荔之緣</div>
+    </div>
+  </footer>
+
+  <script src='js/bootstrap.js'></script>
+  <script src='js/swiper-bundle.js'></script>
+  <script src='js/swiper.js'></script>
+  <script src='js/nav-collapse.js'></script>
+  <script src="js/sweetalert2.all.min.js"></script>
+  <script src="js/products-tab.js"></script>
+  <script src='js/go-top.js'></script>
+  <script src="js/cart.js"></script>
 </body>
 
 </html>

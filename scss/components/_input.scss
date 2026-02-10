@@ -1,3 +1,49 @@
+.form-input {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+
+  @include tablet-landscape {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  /* 設定 label 固定寬度 */
+  .form-label {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    font-weight: 700;
+    margin-bottom: 0;
+    flex: 0 0 100px;
+
+    @include tablet-landscape {
+      flex: auto;
+    }
+  }
+
+  /* 讓 input 與 textarea 填滿剩餘空間 */
+  input,
+  textarea {
+    flex: 1; /* 自動填滿剩餘寬度 */
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid $gray-400;
+    box-sizing: border-box;
+  }
+
+  /* 針對 textarea 額外調整 */
+  textarea {
+    min-height: 120px;
+    resize: vertical; /* 允許使用者垂直縮放 */
+  }
+}
+
+.is-required {
+  color: $accent-red;
+}
+
 .form-control {
   padding: 15px;
   border-radius: 0;
@@ -5,6 +51,15 @@
   &.style-sm {
     padding: 4px;
     border-radius: 3px;
+  }
+}
+
+.code-block {
+  height: 45px;
+
+  img {
+    width: 100%;
+    height: 100%;
   }
 }
 

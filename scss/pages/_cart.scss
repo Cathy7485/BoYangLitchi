@@ -81,17 +81,6 @@
     border-radius: 4px;
   }
 
-  .original-price {
-    font-size: 0.85rem;
-    text-decoration: line-through;
-    color: $gray-500;
-  }
-
-  .sale-price {
-    font-weight: 700;
-    color: $accent-darkBrown;
-  }
-
   .delete-btn {
     background: none;
     border: none;
@@ -101,7 +90,7 @@
     transition: all 0.3s;
 
     &:hover {
-      background-color: $accent-red;
+      background-color: $accent-darkRed;
       color: white;
     }
   }
@@ -133,4 +122,15 @@
     padding: 15px;
     cursor: pointer;
   }
+}
+
+.original-price {
+  font-size: 0.85rem;
+  text-decoration: line-through;
+  color: $gray-500;
+}
+
+.sale-price {
+  font-weight: 700;
+  color: $accent-darkBrown;
 }

@@ -9,10 +9,15 @@
 
 .btn-outline-primary {
   @include buttonStyle($white, $primary, $primary);
+
+  &:hover {
+    background: lighten($secondary, 5%);
+    color: white;
+  }
 }
 
 .btn-danger {
-  @include buttonStyle($accent-red, $white, $accent-red);
+  @include buttonStyle($accent-darkRed, $white, $accent-darkRed);
 
   &:hover {
     color: $white;
@@ -24,7 +29,7 @@
 }
 
 .btn-outline-danger {
-  @include buttonStyle($white, $accent-red, $accent-red);
+  @include buttonStyle($white, $accent-darkRed, $accent-darkRed);
 }
 
 .btn-black {
@@ -60,7 +65,7 @@
 
 .btn-action {
   display: inline-block;
-  background: $accent-red;
+  background: $accent-darkRed;
   color: $white !important;
   padding: 12px 16px;
   font-size: 1.5rem;
@@ -130,4 +135,14 @@
   color: $primary;
   border: solid 1px $primary;
   background: white;
+}
+
+.btns-block {
+  width: 100%;
+  max-width: 80%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 5rem auto 0;
+  gap: 1rem;
 }

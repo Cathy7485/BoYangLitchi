@@ -50,212 +50,89 @@
   }
 }
 
-.album-swiper {
-  position: absolute;
-  left: 50%;
-  transform: translateX(-50%);
-  width: calc(100% + 410px);
-  overflow: initial;
-
-  @include desktop {
-    width: 100%;
-  }
-
-  .swiper-wrapper {
-    display: flex;
-    align-items: center;
-  }
-
+.product-detail {
   .swiper-slide {
-    position: relative;
+    text-align: center;
     display: flex;
     justify-content: center;
     align-items: center;
-    transition: 300ms;
-    transform: scale(0.9);
-    z-index: 0;
 
-    @include desktop {
-      transform: initial;
+    img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
     }
   }
 
-  .swiper-slide-active {
-    position: relative;
-    padding: 12px;
-    border: solid 2px $black;
-    background: $white;
-    transform: scale(1.2);
-    z-index: 1;
-
-    @include desktop {
-      padding: 8px;
-      transform: initial;
-    }
-  }
-
-  img {
-    display: block;
+  .swiper {
     width: 100%;
-    height: 100%;
-    object-fit: cover;
-  }
-}
-
-.album {
-  .swiper-button-prev {
-    position: absolute;
-    top: 50%;
-    left: auto;
-    right: calc(50% + 416px);
-    background: $accent-yellow;
-    border: solid 2px $black;
-    display: block;
-    width: 48px;
-    height: 48px;
-    z-index: 1;
-
-    @include wide-xl {
-      top: auto;
-      right: calc(50% + 4px);
-      bottom: -56px;
-    }
-
-    @include wide {
-      bottom: -88px;
-    }
-
-    @include desktop {
-      bottom: -64px;
-    }
-
-    @include tablet-landscape {
-      left: 0;
-      right: auto;
-    }
-
-    &::after {
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      font-size: 1.5rem;
-      font-weight: 900;
-      color: $black;
-    }
+    height: 300px;
+    margin-left: auto;
+    margin-right: auto;
   }
 
-  .swiper-button-next {
-    position: absolute;
-    top: 50%;
-    left: calc(50% + 416px);
-    right: auto;
-    background: $accent-yellow;
-    border: solid 2px $black;
-    display: block;
-    width: 48px;
-    height: 48px;
-    z-index: 1;
+  .swiper-slide {
+    background-size: cover;
+    background-position: center;
+  }
 
-    @include wide-xl {
-      top: auto;
-      left: calc(50% + 4px);
-      bottom: -56px;
+  .productsSwiper2 {
+    width: 100%;
+    height: auto;
+  }
+
+  .productsSwiper {
+    height: auto;
+    box-sizing: border-box;
+    padding-top: 10px;
+
+    .swiper-slide {
+      width: 25%;
+      height: 100%;
+      opacity: 0.4;
     }
 
-    @include wide {
-      bottom: -88px;
-    }
-
-    @include desktop {
-      bottom: -64px;
-    }
-
-    @include tablet-landscape {
-      left: 56px;
-    }
-
-    &::after {
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      font-size: 1.5rem;
-      font-weight: 900;
-      color: $black;
+    .swiper-slide-thumb-active {
+      opacity: 1;
     }
   }
 }
 
-.event-notice {
-  .swiper-button-next {
-    position: absolute;
-    top: 104px;
-    right: 48px;
-    width: 48px;
-    height: 48px;
-    border: solid 2px $black;
-    background: $black;
-
-    @include tablet-landscape {
-      top: 54px;
-    }
-
-    &::after {
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      color: $white;
-      font-size: 1.5rem;
-      font-weight: 700;
-    }
-  }
+// 商品頁面，下方產品推薦
+.recommendation {
+  position: relative;
 
   .swiper-button-prev {
-    position: absolute;
-    top: 104px;
-    left: calc(100% - 152px);
-    right: auto;
-    width: 48px;
-    height: 48px;
-    border: solid 2px $black;
+    color: $primary;
+  }
 
-    @include tablet-landscape {
-      top: 54px;
-    }
-
-    &::after {
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      color: $black;
-      font-size: 1.5rem;
-      font-weight: 700;
-    }
+  .swiper-button-next {
+    color: $primary;
   }
 
   .swiper-pagination {
-    bottom: 48px;
-
-    @include desktop {
-      bottom: 40px;
-    }
+    display: flex;
+    justify-content: center;
+    position: relative;
 
     @include tablet-landscape {
-      bottom: 30px;
+      justify-content: flex-start;
     }
+  }
 
-    .swiper-pagination-bullet {
-      width: 48px;
-      height: 6px;
-      border-radius: 0;
-      background: $gray-900;
+  .swiper-pagination-bullet {
+    width: 12px;
+    height: 12px;
+    background: $white;
+    opacity: 0.5;
+  }
 
-      &-active {
-        background: $black;
-      }
-    }
+  .swiper-pagination-bullet-active {
+    background: $primary;
+  }
+
+  .product-item {
+    width: 100%;
   }
 }

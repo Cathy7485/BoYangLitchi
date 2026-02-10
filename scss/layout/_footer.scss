@@ -57,24 +57,6 @@
     }
   }
 
-  .social-media-list {
-    list-style: none;
-    padding-left: 0;
-    margin-bottom: 0;
-    display: flex;
-    gap: 8px;
-  }
-
-  .media-btn {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 0.4rem;
-    border: solid 1px white;
-    border-radius: 20px;
-    padding: 4px 8px;
-  }
-
   &-right {
     padding-left: 0;
     margin-bottom: 0;
@@ -92,6 +74,24 @@
       margin-right: 8px;
     }
   }
+}
+
+.social-media-list {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 0;
+  display: flex;
+  gap: 8px;
+}
+
+.media-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.4rem;
+  border: solid 1px white;
+  border-radius: 20px;
+  padding: 4px 8px;
 }
 
 .copyright {

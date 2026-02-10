@@ -58,7 +58,7 @@
     display: none;
   }
 
-  input:checked+.radio-button {
+  input:checked + .radio-button {
     border-color: $black;
     background: $black;
     color: $white;
@@ -133,11 +133,11 @@
       height: 46px;
       padding: 12px;
       background: #000;
-      transition: all .3s;
+      transition: all 0.3s;
 
       &:hover {
         background: $gray-900;
-        transition: all .3s;
+        transition: all 0.3s;
       }
 
       img {
@@ -161,7 +161,7 @@
     top: 50%;
     right: 64px;
     transform: translateY(-50%);
-    color: $accent-red;
+    color: $accent-darkRed;
     font-weight: 600;
     background: transparent;
     border: none;
@@ -175,7 +175,6 @@
   &.active {
     display: block;
   }
-
 }
 
 .purchase {
