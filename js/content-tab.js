@@ -4,7 +4,7 @@ function switchTab(tabId) {
   buttons.forEach((btn) => btn.classList.remove("active"));
 
   // 2. 隱藏所有內容
-  const contents = document.querySelectorAll(".product-content");
+  const contents = document.querySelectorAll("[data-content-panel]");
   contents.forEach((content) => content.classList.remove("active"));
 
   // 3. 為點擊的對象加入 active

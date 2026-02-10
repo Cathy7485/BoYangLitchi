@@ -70,6 +70,10 @@ h4 {
   white-space: nowrap;
 }
 
+.text-left {
+  text-align: left !important;
+}
+
 .text-primary {
   color: #00373a !important;
 }
@@ -484,16 +488,51 @@ body {
   transform: scale(-1);
 }
 
-.page-path {
-  font-size: 16px;
+.breadcrumb-block .container {
+  margin: 0 auto;
+}
+.breadcrumb-block ul {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-size: 1.125rem;
+  font-weight: 600;
+  gap: 1rem;
+}
+
+.table {
+  margin-bottom: 0;
+}
+.table th {
+  width: 20%;
+  color: #0d4a4d;
+  text-align: center;
+}
+.table th:first-child {
+  text-align: left;
+}
+.table th:last-child {
   text-align: right;
-  margin-bottom: 16px;
 }
-.page-path a {
-  color: #000;
+.table td {
+  text-align: center;
 }
-.page-path a:hover {
-  color: #00373a;
+.table td:first-child {
+  text-align: left;
+}
+.table td:last-of-type {
+  text-align: right;
+}
+
+.tracking-num {
+  margin-left: 0.5rem;
+  color: #e35d15;
+}
+.tracking-num:hover {
+  color: #02306c;
 }
 
 @media (max-width: 992px) {
@@ -502,10 +541,7 @@ body {
     width: 100%;
   }
   .table-rwd.column td {
-    padding-left: 86px;
-  }
-  .table-rwd.column td:last-child {
-    padding-left: 0;
+    padding-left: 90px;
   }
 }
 @media (max-width: 992px) {
@@ -536,9 +572,9 @@ body {
     border: none;
     border-bottom: 1px solid #eee;
     position: relative;
-    padding-left: 70px;
+    padding-left: 80px;
     white-space: normal;
-    text-align: left;
+    text-align: center;
   }
   .table-rwd td:before {
     content: attr(data-title);
@@ -552,6 +588,36 @@ body {
     font-weight: bold;
     color: #1a1a1a;
   }
+}
+@media (max-width: 992px) {
+  .table-rwd td:last-of-type {
+    text-align: center;
+  }
+}
+
+.table-head {
+  background: rgba(0, 55, 58, 0.1);
+  color: #00373a;
+}
+.table-head th {
+  text-align: left !important;
+}
+
+.form-block {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  background: #fdfdfd;
+  border: solid 1px rgba(0, 55, 58, 0.5);
+  padding: 1.5rem;
+}
+.form-block .form-title {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.order-form {
+  gap: 2rem;
 }
 
 .form-input {
@@ -1087,6 +1153,11 @@ body {
   width: 100%;
   height: 240px;
 }
+@media (max-width: 992px) {
+  .page-banner {
+    height: 160px;
+  }
+}
 .page-banner::before {
   content: "";
   position: absolute;
@@ -1109,6 +1180,11 @@ body {
   font-size: 2.5rem;
   font-weight: 700;
   z-index: 1;
+}
+@media (max-width: 992px) {
+  .page-banner .page-title {
+    font-size: 1.5rem;
+  }
 }
 .page-banner img {
   width: 100%;
@@ -1301,7 +1377,7 @@ body {
 }
 @media (max-width: 992px) {
   .nav-toggle {
-    display: inline-block;
+    display: block;
   }
 }
 
@@ -1348,21 +1424,6 @@ body {
   .menu-item {
     width: 33.33%;
   }
-}
-
-.breadcrumb-block .container {
-  margin: 0 auto;
-}
-.breadcrumb-block ul {
-  width: 100%;
-  display: flex;
-  flex-wrap: wrap;
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  font-size: 1.125rem;
-  font-weight: 600;
-  gap: 1rem;
 }
 
 .block-margin {
@@ -2010,15 +2071,6 @@ body {
   font-weight: 500;
 }
 
-.contact-block {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-  background: #fdfdfd;
-  border: solid 1px rgba(0, 55, 58, 0.5);
-  padding: 1.5rem;
-}
-
 .location-info {
   background: #f8f8f8;
   display: flex;
@@ -2070,16 +2122,48 @@ body {
   margin-bottom: 4px;
 }
 
+.accordion {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+}
+.accordion .accordion-header .accordion-button {
+  background: rgba(0, 55, 58, 0.2);
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: black;
+}
+.accordion .accordion-header .accordion-button:after {
+  width: 48px;
+  height: 48px;
+  background-image: url("../images/angle-down.png");
+  background-color: #00373a;
+  background-position: center;
+  color: white;
+  border-radius: 50%;
+}
+.accordion .accordion-item {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #717171;
+}
+.accordion .accordion-body {
+  line-height: 1.5;
+}
+
 .tab-buttons {
   display: flex;
   align-items: center;
   gap: 1rem;
 }
 
-.product-content {
+.product-content,
+.faq-content {
   display: none;
 }
-.product-content.active {
+.product-content.active,
+.faq-content.active {
   display: flex;
 }
 

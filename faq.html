@@ -20,16 +20,573 @@
 </head>
 
 <body>
-  常見問題
-</body>
+  <header class='header'>
+    <div class='container'>
+      <ul class='top-list'>
+        <li>
+          <a href='member.html' class='top-btn' title='會員中心'>
+            <img src='images/user-alt.svg' alt='user-icon' />
+            <span class='btn-text'>會員中心</span>
+          </a>
+        </li>
+        <li>
+          <a href='cart.html' class='top-btn cart-btn' title='購物車'>
+            <img src='images/shopping-cart.svg' alt='cart-icon' />
+            <span class='btn-text'>購物車</span>
+            <span class='count'>(0)</span>
+          </a>
+        </li>
+        <li>
+          <div class='nav-toggle'></div>
+        </li>
+      </ul>
+    </div>
+    <div class='logo-container'>
+      <a href='index.html' class='logo'>
+        <img src='images/header-logo.png' alt='logo' />
+      </a>
+    </div>
+    <div class='nav'>
+      <div class='container'>
+        <ul class='inner'>
+          <li class='nav-item'>
+            <a class='nav-link' href='about-us.html' title='關於我們'>關於我們</a>
+          </li>
+          <li class='nav-item'>
+            <a class='nav-link' href='article.html' title='果園日常'>果園日常</a>
+          </li>
+          <li class='nav-item'>
+            <a class='nav-link' href='products.html' title='商品一覽'>商品一覽</a>
+          </li>
+          <li class='nav-item layout-only'>
+            <a class='nav-link transparent' href='#' title='排版用'>排版用的</a>
+          </li>
+          <li class='nav-item'>
+            <a class='nav-link' href='contact.html' title='聯絡我們'>聯絡我們</a>
+          </li>
+          <li class='nav-item'>
+            <a class='nav-link' href='faq.html' title='常見問題'>常見問題 </a>
+          </li>
+          <li class='nav-item'>
+            <a class='nav-link' href='order-tracking.html' title='訂單查詢'>訂單查詢</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </header>
 
-<script src='js/bootstrap.js'></script>
-<script src='js/swiper-bundle.js'></script>
-<script src='js/swiper.js'></script>
-<script src="js/sweetalert2.all.min.js"></script>
-<script src='js/nav-collapse.js'></script>
-<script src='js/go-top.js'></script>
-<script src="js/cart.js"></script>
+  <div class="page-banner">
+    <img src="images/page-banner.jpg" alt="內頁banner圖片">
+    <div class="page-title">常見問題</div>
+  </div>
+
+  <main class="content container page-content">
+    <section class="breadcrumb-block">
+      <ul class="container">
+        <li><a href="index.html">首頁</a> > </li>
+        <li>常見問題 </li>
+      </ul>
+    </section>
+
+    <div class="tab-buttons">
+      <button class="tab-btn active" onclick="switchTab('faq-shopping')">購物常見問題</button>
+      <button class="tab-btn" onclick="switchTab('faq-delivery')">配送取貨問題</button>
+      <button class="tab-btn" onclick="switchTab('faq-membership')">會員常見問題</button>
+      <button class="tab-btn" onclick="switchTab('faq-returns')">退換貨方式</button>
+    </div>
+
+    <div data-content-panel id="faq-shopping" class="product-content active">
+      <div class="accordion" id="accordion01">
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingOne">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne"
+              aria-expanded="true" aria-controls="collapseOne">
+              【購物常見問題】收到的荔枝有瑕疵、壓傷或寄錯商品辦理方式
+            </button>
+          </h2>
+          <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne"
+            data-bs-parent="#accordion01">
+            <div class="accordion-body">
+              生鮮荔枝收到後若有嚴重瑕疵、外箱破損或品項錯誤，請於<strong>簽收後 24 小時內</strong>提出，逾期因鮮果易腐敗特性恕不受理。<br>
+              瑕疵認定：若為荔枝果實黑心、酸敗或物流導致的嚴重擠壓變形，請拍照上傳；若僅為果皮因自然呼吸作用導致的紅轉褐（退色）、或是天然細微生長痕跡，則不屬於瑕疵範圍。<br>
+              物流配送過程中可能造成外層包裝紙箱受損，若未影響內層荔枝果實品質，則不屬於瑕疵範圍。<br>
+              很抱歉讓您收到有問題的鮮果，為加速處理流程，請您將<strong>「物流單據」與「瑕疵果實」</strong>拍照上傳至訂單留言或 email 信箱，客服人員將優先為您處理補寄或退款。
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingTwo">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+              【購物常見問題】生鮮水果退換貨須知（必看）
+            </button>
+          </h2>
+          <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
+            data-bs-parent="#accordionExample">
+            <div class="accordion-body">
+              依據消保法規定，<strong>荔枝屬於保存期限短之生鮮食品，不適用 7 天鑑賞期</strong>。若非商品本身瑕疵（如：個人口感不合、果實大小不一等），恕不接受退換貨。<br>
+              若收到的荔枝有品質問題需申請補償，請務必遵循以下流程：<br>
+              1. <strong>及時開箱拍照</strong>：保留外箱單據與瑕疵果實原狀。<br>
+              2. <strong>維持冷藏存放</strong>：在專人與您聯繫前，請務必將荔枝連同包裝置於冷藏設備保存。<br>
+              3. <strong>聯繫客服</strong>：請來信或來電提供訂單編號 -> <a href="#">點我看聯絡方式</a><br>
+              若非上班時間，請先留言並附上姓名與照片，專人將於隔日協助。請注意，<strong>鮮果切勿在未經溝通前自行寄回</strong>，以免造成商品徹底損毀而無法受理退款。<br>
+              *以下情況恕無法辦理退換貨：<br>
+              1. 簽收超過 24 小時才反應品質問題。<br>
+              2. 商品已拆封食用、剝皮或加工。<br>
+              3. 因收件人地址錯誤、聯絡電話不通導致物流多次配送失敗而造成荔枝變質。<br>
+              4. 個人保存方式不當（如：放置於高溫車內或未冷藏）導致的損壞。
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingThree">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+              【購物常見問題】瑕疵退貨與補償流程
+            </button>
+          </h2>
+          <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree"
+            data-bs-parent="#accordionExample">
+            <div class="accordion-body">
+              辦理「瑕疵退貨」時，請維持荔枝包裹之原狀（含保冷劑、緩衝材料及贈品）。經核對資料完整後，本公司將迅速處理相關事宜。<br>
+              由於荔枝產季極短，若遇產季末期無法提供「新品補寄」時，我們將以<strong>「依比例退款」</strong>方式補償。請於拆封前考慮清楚，若商品已食用完畢或包裝毀損，將影響您申請補償的權益。<br>
+              ※ 注意事項：<br>
+              (1) 若荔枝已剝皮、食用或製作成加工品，恕不接受退貨。<br>
+              (2) 寄回時若未妥善包裝導致運送中二度損壞，恕無法退款。
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingFour">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+              【購物常見問題】退款時效與相關說明
+            </button>
+          </h2>
+          <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour"
+            data-bs-parent="#accordionExample">
+            <div class="accordion-body">
+              A. <strong>作業時間</strong>：本公司確認瑕疵狀況後，將於 10-15 個工作天內將款項匯至您指定的銀行帳戶。<br>
+              B. <strong>免運優惠調整</strong>：若因退貨導致原訂單金額未達免運門檻（例如：兩箱免運，僅退一箱），退款金額將扣除原始出貨之低溫物流運費。<br>
+              C. <strong>信用卡退刷</strong>：使用線上刷卡者，退款作業需 7 個工作天，實際入帳時間依各信用卡發卡銀行之規定為準。<br>
+              D. <strong>出貨限制</strong>：若因個人因素（如：惡意棄單、聯絡不上）導致鮮果耗損並重複退貨，本平台有權暫停後續出貨服務。
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div data-content-panel id="faq-delivery" class="product-content ">
+      <div class="accordion" id="accordion02">
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingFive">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive"
+              aria-expanded="true" aria-controls="collapseFive">
+              【配送取貨問題】有哪些配送方式？多久會收到？
+            </button>
+          </h2>
+          <div id="collapseFive" class="accordion-collapse collapse show" aria-labelledby="headingFive"
+            data-bs-parent="#accordion02">
+            <div class="accordion-body">
+              本平台為確保荔枝新鮮度，統一與<strong>黑貓宅急便</strong>合作進行<strong>低溫冷藏配送</strong>。
+              <br><br>
+              1. <strong>配送時間</strong>：配合荔枝採收期，訂單成立後約 3-5 個工作天內出貨。出貨後通常於隔日送達（偏遠地區除外）。
+              <br>
+              2. <strong>指定時段</strong>：可於訂單備註選擇「不指定」、「13時前」或「14時-18時」，實際送達時間依黑貓司機路線為準。
+              <br>
+              * 提醒您：荔枝產季期間物流較為繁忙，若有延遲請見諒。
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingSix">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix">
+              【配送取貨問題】運費如何計算？有免運優惠嗎？
+            </button>
+          </h2>
+          <div id="collapseSix" class="accordion-collapse collapse" aria-labelledby="headingSix"
+            data-bs-parent="#accordion02">
+            <div class="accordion-body">
+              由於荔枝全程採用黑貓冷藏配送，運費標準如下：
+              <br>
+              1. <strong>本島運費</strong>：單箱低溫運費為 200 元。
+              <br>
+              2. <strong>免運優惠</strong>：全站消費滿 1,500 元（或指定荔枝組合 2 箱以上）即可享有<strong>免費低溫配送</strong>。
+              <br>
+              3. <strong>離島地區</strong>：目前暫不支援離島配送，以確保荔枝運送品質。
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingSeven">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseSeven" aria-expanded="false" aria-controls="collapseSeven">
+              【配送取貨問題】可以親自到場取貨嗎？（自取說明）
+            </button>
+          </h2>
+          <div id="collapseSeven" class="accordion-collapse collapse" aria-labelledby="headingSeven"
+            data-bs-parent="#accordion02">
+            <div class="accordion-body">
+              可以的！如果您居住在產地附近，歡迎選擇<strong>「現場自取」</strong>以省下運費。
+              <br><br>
+              1. <strong>自取地點</strong>：荔枝園集貨場（詳細地址將於下單後發送至簡訊/Email）。
+              <br>
+              2. <strong>自取流程</strong>：請於結帳頁面勾選「現場自取」，並選擇預計取貨日期。
+              <br>
+              3. <strong>取貨時間</strong>：每日 09:00 - 17:00（產季期間無休）。
+              <br>
+              * <strong>注意</strong>：請務必收到「取貨通知」後再前往，以確保現場有現採的新鮮荔枝可領取。
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingEight">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseEight" aria-expanded="false" aria-controls="collapseEight">
+              【配送取貨問題】如果黑貓司機配送時我不在家怎麼辦？
+            </button>
+          </h2>
+          <div id="collapseEight" class="accordion-collapse collapse" aria-labelledby="headingEight"
+            data-bs-parent="#accordion02">
+            <div class="accordion-body">
+              荔枝為冷藏鮮果，離開冷藏環境過久會影響品質。
+              <br>
+              1. <strong>再次配送</strong>：黑貓司機通常會電話聯絡，若無人接聽，商品將回還黑貓營業所冷藏放置，並於隔日再次配送。
+              <br>
+              2. <strong>管理室代收</strong>：若需管理室代收，請確認管理室具備<strong>冷藏存放設備</strong>。
+              <br>
+              3. <strong>風險告知</strong>：因收件人聯絡不上導致多次配送失敗，造成荔枝鮮度下降或變質，本平台恕不接受退換貨。建議下單後留意手機通知。
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div data-content-panel id="faq-membership" class="product-content ">
+      <div class="accordion" id="accordion03">
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingNine">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseNine"
+              aria-expanded="true" aria-controls="collapseNine">
+              【會員常見問題】如何加入會員？有什麼優惠嗎？
+            </button>
+          </h2>
+          <div id="collapseNine" class="accordion-collapse collapse show" aria-labelledby="headingNine"
+            data-bs-parent="#accordion03">
+            <div class="accordion-body">
+              點選頁面右上角的「會員註冊」，可透過手機號碼、電子郵件或 LINE 快速加入。
+              <br><br>
+              <strong>會員專屬優惠：</strong>
+              <br>
+              1. <strong>入會禮</strong>：註冊成功即贈 50 元購物金，可立即折抵訂單。
+              <br>
+              2. <strong>產季預購</strong>：荔枝產季前，會員可享有優先下單權與搶先預購優惠。
+              <br>
+              3. <strong>集點折現</strong>：每消費 100 元可累積 1 點「荔枝點」，1 點即折抵 1 元。
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingTen">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseTen" aria-expanded="false" aria-controls="collapseTen">
+              【會員常見問題】忘記密碼怎麼辦？
+            </button>
+          </h2>
+          <div id="collapseTen" class="accordion-collapse collapse" aria-labelledby="headingTen"
+            data-bs-parent="#accordion03">
+            <div class="accordion-body">
+              請在會員登入頁面點選<strong>「忘記密碼」</strong>，輸入註冊時填寫的手機號碼或 Email，系統將自動發送驗證碼協助您重新設定密碼。
+              <br>
+              若您是使用 LINE 快速登入，則不需設定密碼，直接再次點選 LINE 登入即可。
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingEleven">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseEleven" aria-expanded="false" aria-controls="collapseEleven">
+              【會員常見問題】會員等級如何調整？有 VIP 制度嗎？
+            </button>
+          </h2>
+          <div id="collapseEleven" class="accordion-collapse collapse" aria-labelledby="headingEleven"
+            data-bs-parent="#accordion03">
+            <div class="accordion-body">
+              本平台依年度累積消費金額設有 VIP 制度：
+              <br>
+              1. <strong>一般會員</strong>：註冊即可享有。
+              <br>
+              2. <strong>黃金 VIP</strong>：年消費滿 5,000 元，享有全站 95 折與生日禮金。
+              <br>
+              3. <strong>鑽石 VIP</strong>：年消費滿 10,000 元，享有全站 9 折與「頂級玉荷包」產季優先配送權。
+              <br>
+              * 等級調整將於每年荔枝產季結束後統一結算與更新。
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingTwelve">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseTwelve" aria-expanded="false" aria-controls="collapseTwelve">
+              【會員常見問題】可以更改收件人姓名或配送地址嗎？
+            </button>
+          </h2>
+          <div id="collapseTwelve" class="accordion-collapse collapse" aria-labelledby="headingTwelve"
+            data-bs-parent="#accordion03">
+            <div class="accordion-body">
+              1. <strong>更改會員資料</strong>：登入後至「個人檔案」即可修改聯繫方式。
+              <br>
+              2. <strong>更改訂單收件地</strong>：若訂單狀態為「待處理」，可自行於訂單詳情修改；若訂單已進入「出貨中（黑貓配送中）」狀態，則無法更改地址。
+              <br>
+              * 提醒您，荔枝為鮮果配送，地址填寫錯誤導致無法送達將由買家負擔耗損費用，下單前請務必確認地址資訊。
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <div data-content-panel id="faq-returns" class="product-content ">
+      <div class="accordion" id="accordionExample">
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingOne">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne"
+              aria-expanded="true" aria-controls="collapseOne">
+              【退換貨方式】收到的商品瑕疵或缺件或寄錯商品
+            </button>
+          </h2>
+          <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne"
+            data-bs-parent="#accordionExample">
+            <div class="accordion-body">
+              收到商品後如果有瑕疵或是缺件寄錯商品請於七天內提出，超過七天一律不受理。<br>
+              商品是否有瑕疵由我司檢測部門認定，如商品因使用者自身問題導致無法正常使用則不屬於瑕疵。<br>
+              不同材質商品因製造工藝的不同，可能會產生刮痕擦傷、小凹凸點、污點輕微掉漆皆屬於正常現象不屬於瑕疵。<br>
+              物流送貨途中可能造成商品包裝受損，商品包裝受損不屬於瑕疵。<br>
+              很抱歉讓您收到有問題的商品，如您的商品有瑕疵問題，<br>
+              為加速處理流程，您可以拍照上傳至訂單留言及email信箱，<br>
+              並留下您的問題說明，客服人員將會盡力幫您幫處理。
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingTwo">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+              【退換貨方式】退換貨須知
+            </button>
+          </h2>
+          <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
+            data-bs-parent="#accordionExample">
+            <div class="accordion-body">
+              建議您於收到商品後，立即開箱確認您訂購的品項、數量。若食品本身有變質現象，或發生非人為因素之商品損毀、刮傷、運輸過程造成包裝破損不完整者，請您盡速通知本網站，我們會進行商品瑕疵或損壞鑑定，並盡速將新品寄給您。
+              <br>
+              若商品本身有瑕疵，可申請更換新品或退貨，請於到貨當日與我們聯絡，請參閱以下流程：<br>
+              1. 拍照存證。<br>
+              2. 維持商品原狀：全新、包裝完整。<br>
+              3. 請來電與我們聯繫 -> 點我看聯絡方式<br>
+              若非上班時間，請直接來信，並請留下您的姓名、電話及訂單編號，隔日將會有專人與您聯繫，請不要先自行寄回唷！<br>
+              *以下情況無法接受退換貨：<br>
+              1. 商品簽收超過七天。<br>
+              2. 商品已拆封使用。<br>
+              3. 人為因素而產生的破壞，如：變形、失溫、過期、保存不良造成變質。<br>
+              4. 退貨商品包裝破損不完整，或發票、配件不齊者。<br>
+              5. 惡意或大量退貨。<br>
+              6. 因個人因素而申請退貨、退費者，若下一次再訂購相同商品，則無法要求再次退貨、退費 。
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingThree">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+              【退換貨方式】退貨流程
+            </button>
+          </h2>
+          <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree"
+            data-bs-parent="#accordionExample">
+            <div class="accordion-body">
+              「退貨」時請將商品本體、贈品、內外包裝以及所有附隨文件、資料等一併寄回，本公司將迅速為您辦理退貨事宜。<br>
+              經確認之瑕疵品退回時，必須保持商品、贈品、附件、包裝、及所有附隨文件及資料的完整性。若有缺件、商品毀損、食品變質等不完整情況發生，將影響您退貨的權益，請考慮清楚後再拆封或食用。<br>
+              ※ 注意事項<br>
+              有下列情況，恕無法接受退換貨：<br>
+              (1) 商品已切割、食用、飲用。<br>
+              (2) 未附原包裝盒或裝盒已破損。
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingFour">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+              data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+              【退換貨方式】退款說明
+            </button>
+          </h2>
+          <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour"
+            data-bs-parent="#accordionExample">
+            <div class="accordion-body">
+              A. 本公司收到退貨商品後將拆封確認商品、相關附件是否完整，經審核後會由客服人員為您辦理退貨暨退款事宜，經本站收到後15個工作天內會將退款的費用匯至您指定的銀行帳戶。
+              <br>
+              B. 若因退貨導致不符贈品贈送原則，將依退貨後總金額變更贈品內容，優惠折扣亦將依退貨後之購買金額重新計算；若造成訂單商品金額未達購物免運費標準，仍將於退貨退款時扣除原訂單之物流費。
+              <br>
+              C. 使用線上刷卡或轉帳付款服務，若欲辦理退款，需請刷卡人主動提供個人資料，作業時間至少需七個工作天，因此衍生之額外費用，將由刷卡人自行負擔。
+              <br>
+              D. 如因個案因素退貨次數過多，多樂食品將視情況決定是否暫停出貨，煩請見諒。
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- 懸浮選單 -->
+  <section class="side-menu">
+    <div class="menu-item cart" data-bs-toggle="offcanvas" data-bs-target="#offcanvasRight"
+      aria-controls="offcanvasRight">
+      <div class="icon-cart">
+        <img src="images/shopping-cart.svg" alt="購物車圖示" />
+      </div>
+    </div>
+    <a href="#" target="_blank" class="menu-item line" title="LINE 官方">
+      <i class="icon-line">
+        <img src="images/line.svg" alt="LINE圖示" />
+      </i>
+    </a>
+    <a href="javascript:void(0)" class="menu-item top goTopBtn" title="回到頂端">
+      <i class="icon-top"><img src="images/go-top.png" alt="" /></i>
+    </a>
+  </section>
+
+  <!-- 購物車內容，右側側邊攔 -->
+  <section class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasRight" aria-labelledby="offcanvasRightLabel">
+    <div class="offcanvas-header">
+      <div class="cart-header">
+      </div>
+      <h5 class="offcanvas-title" id="offcanvasRightLabel">
+        購物清單(<span class="cart-count">1</span>)
+      </h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body cart-content product-list">
+
+      <ul class="cart-items">
+        <li class="item">
+          <div class="product-img">
+            <img src="images/product01.jpg" alt="產品圖片">
+          </div>
+
+          <div class="product-info-wrapper">
+            <div class="product-title">大樹玉荷包【 頂級禮盒 】</div>
+            <div class="sort">五斤</div>
+
+            <div class="price-and-control">
+              <select class="qty-select">
+                <option value="1">1</option>
+                <option value="2" selected>2</option>
+                <option value="3">3</option>
+              </select>
+
+              <div class="price-block">
+                <div class="original-price">NT$2200</div>
+                <div class="sale-price">NT$1200</div>
+              </div>
+
+              <button class="delete-btn">✕ 刪除</button>
+            </div>
+          </div>
+        </li>
+
+        <li class="item">
+          <div class="product-img">
+            <img src="images/product02.jpg" alt="產品圖片">
+          </div>
+
+          <div class="product-info-wrapper">
+            <div class="product-title">大樹玉荷包【 特級禮盒 】</div>
+            <div class="sort">五斤</div>
+
+            <div class="price-and-control">
+              <select class="qty-select">
+                <option value="1" selected>1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+              </select>
+
+              <div class="price-block">
+                <div class="original-price">NT$2000</div>
+                <div class="sale-price">NT$1000</div>
+              </div>
+
+              <button class="delete-btn">✕ 刪除</button>
+            </div>
+          </div>
+        </li>
+      </ul>
+
+      <div class="cart-footer">
+        <div class="subtotal">小計：<span class="total-price">120</span></div>
+        <button class="btn-checkout">前往結帳</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container d-flex justify-content-between align-items-center mb-5">
+      <div class="footer-left">
+        <div class="footer-logo">
+          <img src="images/footer-logo_w.png" alt="footer-logo" />
+        </div>
+        <ul class="social-media-list">
+          <li>
+            <a href="#" class="media-btn" title="線上諮詢">
+              <img src="images/line.svg" alt="line-icon" />
+              線上諮詢
+            </a>
+          </li>
+          <li>
+            <a href="#" class="media-btn" title="粉絲專業">
+              <img src="images/facebook.svg" alt="facebook-icon" />
+              粉絲專業
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <ul class="footer-right">
+        <li>聯絡地址：高雄市大樹區</li>
+        <li>
+          聯絡電話：<a href="tel:+886-9-86535272" class="text-decoration-underline">0986535272</a>
+        </li>
+        <li>
+          聯絡信箱：<a href="mailto:hbcagri100@gmail.com" class="text-decoration-underline">hbcagri100@gmail.com</a>
+        </li>
+        <li>
+          <a href="privacy-policy.html" title="網站隱私權宣告">網站隱私權宣告</a>
+          <span class="px-2">|</span>
+          <a href="terms.html" title="使用條款">使用條款</a>
+        </li>
+      </ul>
+    </div>
+    <div class="container">
+      <div class="copyright">Copyright 2026 © 柏揚荔之緣</div>
+    </div>
+  </footer>
+
+  <script src='js/bootstrap.js'></script>
+  <script src='js/swiper-bundle.js'></script>
+  <script src='js/swiper.js'></script>
+  <script src="js/sweetalert2.all.min.js"></script>
+  <script src='js/nav-collapse.js'></script>
+  <script src="js/content-tab.js"></script>
+  <script src='js/go-top.js'></script>
+  <script src="js/cart.js"></script>
 </body>
 
 </html>

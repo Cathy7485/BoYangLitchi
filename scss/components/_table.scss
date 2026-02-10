@@ -1,3 +1,41 @@
+.table {
+  margin-bottom: 0;
+
+  th {
+    width: calc(100% / 5);
+    color: $secondary;
+    text-align: center;
+
+    &:first-child {
+      text-align: left;
+    }
+
+    &:last-child {
+      text-align: right;
+    }
+  }
+  td {
+    text-align: center;
+
+    &:first-child {
+      text-align: left;
+    }
+
+    &:last-of-type {
+      text-align: right;
+    }
+  }
+}
+
+.tracking-num {
+  margin-left: 0.5rem;
+  color: $accent-orange;
+
+  &:hover {
+    color: $accent-blue;
+  }
+}
+
 .table-rwd {
   &.column {
     @include desktop {
@@ -7,11 +45,7 @@
       }
 
       td {
-        padding-left: 86px;
-
-        &:last-child {
-          padding-left: 0;
-        }
+        padding-left: 90px;
       }
     }
   }
@@ -47,9 +81,9 @@
       border: none;
       border-bottom: 1px solid #eee;
       position: relative;
-      padding-left: 70px;
+      padding-left: 80px;
       white-space: normal;
-      text-align: left;
+      text-align: center;
 
       &:before {
         content: attr(data-title);
@@ -64,6 +98,19 @@
         color: #1a1a1a;
       }
     }
+    &:last-of-type {
+      @include desktop {
+        text-align: center;
+      }
+    }
+  }
+}
 
+.table-head {
+  background: rgba($primary, 0.1);
+  color: $primary;
+
+  th {
+    text-align: left !important;
   }
 }

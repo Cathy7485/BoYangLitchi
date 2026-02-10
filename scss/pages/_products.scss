@@ -4,7 +4,8 @@
   gap: 1rem;
 }
 
-.product-content {
+.product-content,
+.faq-content {
   display: none;
 
   &.active {

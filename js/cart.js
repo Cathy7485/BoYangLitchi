@@ -65,16 +65,20 @@ const plusBtn = document.getElementById("plus");
 const qtyInput = document.getElementById("quantity");
 
 // 減少數量
-minusBtn.addEventListener("click", () => {
-  let currentValue = parseInt(qtyInput.value);
-  if (currentValue > 1) {
-    // 確保不小於 1
-    qtyInput.value = currentValue - 1;
-  }
-});
+if (minusBtn) {
+  minusBtn.addEventListener("click", () => {
+    let currentValue = parseInt(qtyInput.value);
+    if (currentValue > 1) {
+      // 確保不小於 1
+      qtyInput.value = currentValue - 1;
+    }
+  });
+}
 
 // 增加數量
-plusBtn.addEventListener("click", () => {
-  let currentValue = parseInt(qtyInput.value);
-  qtyInput.value = currentValue + 1;
-});
+if (plusBtn) {
+  plusBtn.addEventListener("click", () => {
+    let currentValue = parseInt(qtyInput.value);
+    qtyInput.value = currentValue + 1;
+  });
+}
