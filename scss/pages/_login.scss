@@ -22,12 +22,24 @@
 }
 
 .provider-content {
+  width: 100%;
+  max-width: 90%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
   text-align: center;
-  padding-top: 16px;
-  margin-bottom: 32px;
+  gap: 1rem;
+  margin-bottom: 2rem;
 
   .title {
-    margin-bottom: 32px;
+    font-weight: 600;
+    color: $primary;
+  }
+
+  .notice-text {
+    font-size: 1rem;
+    color: $accent-darkBrown;
   }
 }
 

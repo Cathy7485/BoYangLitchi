@@ -49,16 +49,6 @@ document.addEventListener("DOMContentLoaded", function () {
   updateCartTotals();
 });
 
-// 彈窗
-function showCartAlert() {
-  Swal.fire({
-    title: "成功！",
-    text: "商品已加入購物車",
-    icon: "success",
-    // confirmButtonText: "太棒了",
-  });
-}
-
 // 商品頁面的數量增加、減少
 const minusBtn = document.getElementById("minus");
 const plusBtn = document.getElementById("plus");
@@ -80,5 +70,62 @@ if (plusBtn) {
   plusBtn.addEventListener("click", () => {
     let currentValue = parseInt(qtyInput.value);
     qtyInput.value = currentValue + 1;
+  });
+}
+
+// 彈窗狀態
+function showAlert(type, onConfirm = null) {
+  const config = {
+    // 成功與失敗
+    paySuccess: { title: "付款成功", icon: "success", text: "" },
+    payError: { title: "付款失敗", icon: "error", text: "請檢查您的信用卡資訊或餘額。" },
+    cartSuccess: { title: "已加入購物車", icon: "success", text: "" },
+    formSuccess: { title: "已送出表單", icon: "success", text: "請注意您的手機簡訊" },
+    memberSuccess: { title: "已送出表單", icon: "success", text: "" },
+
+    // 1. 提醒
+    notice: { title: "溫馨小提醒", icon: "info", text: "荔枝產季即將結束，請把握最後訂購機會！" },
+
+    // 2. 處理中 (通常會關閉按鈕，避免重複點擊)
+    processing: {
+      title: "訂單處理中",
+      icon: "info",
+      text: "請稍候，正在為您連線至金流系統...",
+      showConfirmButton: false,
+      allowOutsideClick: false,
+    },
+
+    // 3. 確定要取消嗎
+    confirmCancel: {
+      title: "確定要取消嗎？",
+      icon: "warning",
+      text: "取消後，購物車內的商品將不會被保存。",
+      showCancelButton: true,
+      confirmButtonText: "確認",
+      cancelButtonText: "返回",
+      confirmButtonColor: "#00373a",
+      cancelButtonColor: "#a6a6a6",
+    },
+  };
+
+  const selected = config[type];
+
+  // 執行 SweetAlert
+  Swal.fire({
+    title: selected.title,
+    text: selected.text,
+    icon: selected.icon,
+    showCancelButton: selected.showCancelButton || false,
+    confirmButtonText: selected.confirmButtonText || "確定",
+    cancelButtonText: selected.cancelButtonText || "取消",
+    confirmButtonColor: selected.confirmButtonColor || "#00373a", // 預設綠色
+    cancelButtonColor: selected.cancelButtonColor || "#aaa",
+    showConfirmButton: selected.showConfirmButton ?? true,
+    allowOutsideClick: selected.allowOutsideClick ?? true,
+  }).then((result) => {
+    // 如果有傳入確認後要執行的 function (例如取消訂單)
+    if (result.isConfirmed && onConfirm) {
+      onConfirm();
+    }
   });
 }
