@@ -545,6 +545,14 @@ body {
   }
 }
 @media (max-width: 992px) {
+  .table-rwd.keep-thead thead {
+    display: block;
+  }
+  .table-rwd.keep-thead td {
+    padding-left: 8px;
+  }
+}
+@media (max-width: 992px) {
   .table-rwd thead {
     display: none;
   }
@@ -2487,6 +2495,7 @@ body {
 .provider-content .notice-text {
   font-size: 1rem;
   color: #af7317;
+  background: transparent;
 }
 
 .provider-btn {

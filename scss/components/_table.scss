@@ -50,6 +50,18 @@
     }
   }
 
+  &.keep-thead {
+    @include desktop {
+      thead {
+        display: block;
+      }
+
+      td {
+        padding-left: 8px;
+      }
+    }
+  }
+
   thead {
     @include desktop {
       display: none;
