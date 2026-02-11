@@ -1,3 +1,126 @@
+// 彈窗狀態
+function showAlert(type, onConfirm = null) {
+  const config = {
+    // 成功與失敗
+    paySuccess: { title: "付款成功", icon: "success", text: "" },
+    payError: { title: "付款失敗", icon: "error", text: "請檢查您的信用卡資訊或餘額。" },
+    cartSuccess: { title: "已加入購物車", icon: "success", text: "" },
+    formSuccess: { title: "已送出表單", icon: "success", text: "請注意您的手機簡訊" },
+    memberSuccess: { title: "已送出表單", icon: "success", text: "" },
+    deleteSuccess: { title: "已刪除成功", icon: "success", text: "" },
+    couponSuccess: { title: "已套用優惠", icon: "success", text: "" },
+    couponError: { title: "優惠套用失敗", icon: "error", text: "請確認優惠券代碼" },
+
+    deleteCheck: {
+      title: "確定要刪除嗎？",
+      icon: "question",
+      text: "",
+      showCancelButton: true,
+      confirmButtonText: "確認",
+      cancelButtonText: "取消",
+    },
+
+    // 1. 提醒
+    notice: { title: "溫馨小提醒", icon: "info", text: "荔枝產季即將結束，請把握最後訂購機會！" },
+
+    // 2. 處理中 (通常會關閉按鈕，避免重複點擊)
+    processing: {
+      title: "訂單處理中",
+      icon: "info",
+      text: "請稍候，正在為您連線至金流系統...",
+      showConfirmButton: false,
+      allowOutsideClick: false,
+    },
+
+    // 3. 確定要取消嗎
+    confirmCancel: {
+      title: "確定要取消嗎？",
+      icon: "warning",
+      text: "取消後，購物車內的商品將不會被保存。",
+      showCancelButton: true,
+      confirmButtonText: "確認",
+      cancelButtonText: "返回",
+      confirmButtonColor: "#00373a",
+      cancelButtonColor: "#a6a6a6",
+    },
+  };
+
+  const selected = config[type];
+
+  // 執行 SweetAlert
+  Swal.fire({
+    title: selected.title,
+    text: selected.text,
+    icon: selected.icon,
+    showCancelButton: selected.showCancelButton || false,
+    confirmButtonText: selected.confirmButtonText || "確定",
+    cancelButtonText: selected.cancelButtonText || "取消",
+    confirmButtonColor: selected.confirmButtonColor || "#00373a", // 預設綠色
+    cancelButtonColor: selected.cancelButtonColor || "#aaa",
+    showConfirmButton: selected.showConfirmButton ?? true,
+    allowOutsideClick: selected.allowOutsideClick ?? true,
+  }).then((result) => {
+    // 如果有傳入確認後要執行的 function (例如取消訂單)
+    if (result.isConfirmed && onConfirm) {
+      onConfirm();
+    }
+  });
+}
+
+// ---------------------------------------
+
+// 購物車頁面的邏輯
+// 1. 選取必要的元素
+const tableBody = document.querySelector("table tbody");
+const totalCountDisplay = document.getElementById("cart-total-count");
+
+// 更新數量的函式
+function updateCartCount() {
+  const currentItems = tableBody.querySelectorAll("tr").length;
+  totalCountDisplay.textContent = currentItems;
+}
+
+// 2. 監聽點擊事件
+tableBody.addEventListener("click", function (e) {
+  // 檢查點擊的是否為刪除按鈕 (請確保按鈕有 class="btn-delete")
+  if (e.target && e.target.closest(".btn-delete")) {
+    const targetRow = e.target.closest("tr");
+
+    // 步驟一：呼叫「詢問確認」彈窗
+    showAlert("deleteCheck", function () {
+      // 使用者點擊確認後執行：
+      // 1. 移除該列資料
+      targetRow.remove();
+
+      // 2. 更新上方顯示的總數量
+      updateCartCount();
+
+      // 3. 步驟二：顯示「已刪除成功」彈窗
+      // 注意：這裡不傳入第二個參數，因為成功提示後通常不需再做額外動作
+      showAlert("deleteSuccess");
+    });
+  }
+});
+
+document.querySelectorAll('input[name="delivery-method"]').forEach((radio) => {
+  radio.addEventListener("change", function () {
+    const timeSection = document.getElementById("delivery-time-section");
+    const addressSection = document.getElementById("address-section");
+
+    if (this.value === "自行取貨") {
+      // 顯示地址，隱藏時段
+      timeSection.style.display = "none";
+      addressSection.style.display = "flex";
+    } else {
+      // 顯示時段，隱藏地址
+      timeSection.style.display = "flex";
+      addressSection.style.display = "none";
+    }
+  });
+});
+// --------------------------------
+
+// 右側購物車收合選單內的邏輯
 document.addEventListener("DOMContentLoaded", function () {
   const cartList = document.querySelector(".cart-items");
   const countDisplay = document.querySelector(".cart-count"); // 頂部數字
@@ -70,62 +193,5 @@ if (plusBtn) {
   plusBtn.addEventListener("click", () => {
     let currentValue = parseInt(qtyInput.value);
     qtyInput.value = currentValue + 1;
-  });
-}
-
-// 彈窗狀態
-function showAlert(type, onConfirm = null) {
-  const config = {
-    // 成功與失敗
-    paySuccess: { title: "付款成功", icon: "success", text: "" },
-    payError: { title: "付款失敗", icon: "error", text: "請檢查您的信用卡資訊或餘額。" },
-    cartSuccess: { title: "已加入購物車", icon: "success", text: "" },
-    formSuccess: { title: "已送出表單", icon: "success", text: "請注意您的手機簡訊" },
-    memberSuccess: { title: "已送出表單", icon: "success", text: "" },
-
-    // 1. 提醒
-    notice: { title: "溫馨小提醒", icon: "info", text: "荔枝產季即將結束，請把握最後訂購機會！" },
-
-    // 2. 處理中 (通常會關閉按鈕，避免重複點擊)
-    processing: {
-      title: "訂單處理中",
-      icon: "info",
-      text: "請稍候，正在為您連線至金流系統...",
-      showConfirmButton: false,
-      allowOutsideClick: false,
-    },
-
-    // 3. 確定要取消嗎
-    confirmCancel: {
-      title: "確定要取消嗎？",
-      icon: "warning",
-      text: "取消後，購物車內的商品將不會被保存。",
-      showCancelButton: true,
-      confirmButtonText: "確認",
-      cancelButtonText: "返回",
-      confirmButtonColor: "#00373a",
-      cancelButtonColor: "#a6a6a6",
-    },
-  };
-
-  const selected = config[type];
-
-  // 執行 SweetAlert
-  Swal.fire({
-    title: selected.title,
-    text: selected.text,
-    icon: selected.icon,
-    showCancelButton: selected.showCancelButton || false,
-    confirmButtonText: selected.confirmButtonText || "確定",
-    cancelButtonText: selected.cancelButtonText || "取消",
-    confirmButtonColor: selected.confirmButtonColor || "#00373a", // 預設綠色
-    cancelButtonColor: selected.cancelButtonColor || "#aaa",
-    showConfirmButton: selected.showConfirmButton ?? true,
-    allowOutsideClick: selected.allowOutsideClick ?? true,
-  }).then((result) => {
-    // 如果有傳入確認後要執行的 function (例如取消訂單)
-    if (result.isConfirmed && onConfirm) {
-      onConfirm();
-    }
   });
 }

@@ -59,7 +59,7 @@
   tbody {
     td:first-child {
       @include desktop {
-        display: none;
+        text-align: right;
       }
     }
 
@@ -83,7 +83,7 @@
       position: relative;
       padding-left: 80px;
       white-space: normal;
-      text-align: center;
+      text-align: right;
 
       &:before {
         content: attr(data-title);
@@ -95,12 +95,12 @@
         white-space: nowrap;
         text-align: left;
         font-weight: bold;
-        color: #1a1a1a;
+        color: $secondary;
       }
     }
     &:last-of-type {
       @include desktop {
-        text-align: center;
+        text-align: right;
       }
     }
   }

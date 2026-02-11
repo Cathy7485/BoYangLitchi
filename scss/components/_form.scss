@@ -43,3 +43,41 @@
 .w-100 {
   width: 100%;
 }
+
+.option-button {
+  width: calc(50% - 0.5rem);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  align-items: center;
+  border: solid 1px $primary;
+  padding: 0.5rem;
+  cursor: pointer;
+
+  &:has(input:checked) {
+    border-color: $primary;
+    background-color: rgba($primary, 70%);
+    color: white;
+  }
+
+  input {
+    width: 32px;
+    height: 32px;
+    transform: scale(1.5);
+    margin-left: 0.5rem;
+  }
+
+  .content {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0;
+    gap: 0.5rem;
+  }
+}
+
+.option-button-block {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem !important;
+}
