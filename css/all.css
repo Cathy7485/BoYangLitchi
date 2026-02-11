@@ -207,7 +207,7 @@ img {
 
 @font-face {
   font-family: "Noto Serif TC";
-  src: url("../../font/NotoSerifTC-VariableFont_wght.ttf") format("truetype");
+  src: url("../font/NotoSerifTC-VariableFont_wght.ttf") format("truetype");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -666,6 +666,11 @@ body {
   padding: 0.5rem;
   cursor: pointer;
 }
+@media (max-width: 992px) {
+  .option-button {
+    width: 100%;
+  }
+}
 .option-button:has(input:checked) {
   border-color: #00373a;
   background-color: rgba(0, 55, 58, 0.7);
@@ -1051,27 +1056,6 @@ body {
   text-overflow: ellipsis; /* 省略號 ... */
 }
 
-.sort-tag {
-  display: inline-block;
-  height: 36px;
-  padding: 4px 8px;
-  font-weight: 600;
-  text-align: center;
-}
-.sort-tag.yellow-bg {
-  background: #ffc800;
-}
-.sort-tag.green-bg {
-  background: #adcdce;
-  color: #fff;
-}
-.sort-tag.gray-bg {
-  background: #a6a6a6;
-  color: #434343;
-  padding: 4px 8px;
-  box-shadow: none;
-}
-
 .offcanvas {
   z-index: 9999;
 }
@@ -1087,9 +1071,20 @@ body {
 }
 @media (max-width: 992px) {
   .header {
-    position: relative;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 9999;
+    width: 100%;
+    height: 96px;
     flex-direction: row-reverse;
     padding: 0 0.5rem;
+  }
+}
+@media (max-width: 992px) {
+  .header .container {
+    margin-left: auto;
+    margin-right: 0;
   }
 }
 
@@ -1145,6 +1140,11 @@ body {
   display: flex;
   justify-content: center;
 }
+@media (max-width: 992px) {
+  .logo-container {
+    position: initial;
+  }
+}
 
 .logo {
   display: block;
@@ -1165,12 +1165,11 @@ body {
 }
 @media (max-width: 992px) {
   .logo {
-    position: relative;
-    top: initial;
-    left: initial;
+    width: 120px;
+    height: 120px;
+    top: 0;
+    left: 1rem;
     transform: initial;
-    width: 96px;
-    height: 96px;
   }
 }
 .logo img {
@@ -1188,6 +1187,7 @@ body {
 }
 @media (max-width: 992px) {
   .banner {
+    margin-top: 96px;
     height: 320px;
   }
 }
@@ -1207,6 +1207,7 @@ body {
 }
 @media (max-width: 992px) {
   .page-banner {
+    margin-top: 96px;
     height: 160px;
   }
 }
@@ -1361,7 +1362,6 @@ body {
     position: absolute;
     top: 100%;
     left: 0;
-    z-index: 9999;
   }
 }
 .nav ul {
@@ -1383,6 +1383,11 @@ body {
   .nav ul {
     flex-direction: column;
     gap: 16px;
+  }
+}
+@media (max-width: 992px) {
+  .nav .container {
+    margin: 0 auto;
   }
 }
 @media (max-width: 992px) {
@@ -1971,6 +1976,7 @@ body {
   background: #00373a;
   color: white;
   font-weight: 700;
+  text-align: center;
   border: none;
   padding: 15px;
   cursor: pointer;
@@ -2092,6 +2098,12 @@ body {
   background: #f8f8f8;
   color: #00373a;
   font-weight: 500;
+}
+
+.contact-title {
+  color: #00373a;
+  font-size: 1.5rem;
+  font-weight: 700;
 }
 
 .location-info {
@@ -2418,10 +2430,50 @@ body {
   }
 }
 .banner-swiper .swiper-button-prev {
+  top: auto;
+  bottom: 10px;
+  left: auto;
+  right: 68px;
   color: #fff;
+  display: inline-block;
+  width: 44px;
+  height: 44px;
+  border: solid 2px white;
+  border-radius: 80px;
+  transition: all 0.3s;
+}
+.banner-swiper .swiper-button-prev:after {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 1rem;
+}
+.banner-swiper .swiper-button-prev:hover {
+  background: rgba(255, 255, 255, 0.3);
 }
 .banner-swiper .swiper-button-next {
+  top: auto;
+  bottom: 10px;
+  left: auto;
+  right: 16px;
   color: #fff;
+  display: inline-block;
+  width: 44px;
+  height: 44px;
+  border: solid 2px white;
+  border-radius: 80px;
+  transition: all 0.3s;
+}
+.banner-swiper .swiper-button-next:after {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 1rem;
+}
+.banner-swiper .swiper-button-next:hover {
+  background: rgba(255, 255, 255, 0.3);
 }
 .banner-swiper .swiper-pagination {
   display: flex;

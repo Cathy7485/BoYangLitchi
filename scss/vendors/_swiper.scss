@@ -21,11 +21,57 @@
   }
 
   .swiper-button-prev {
+    top: auto;
+    bottom: 10px;
+    left: auto;
+    right: 68px;
+
     color: $white;
+    display: inline-block;
+    width: 44px;
+    height: 44px;
+    border: solid 2px white;
+    border-radius: 80px;
+    transition: all 0.3s;
+
+    &:after {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font-size: 1rem;
+    }
+
+    &:hover {
+      background: rgba(white, 0.3);
+    }
   }
 
   .swiper-button-next {
+    top: auto;
+    bottom: 10px;
+    left: auto;
+    right: 16px;
+
     color: $white;
+    display: inline-block;
+    width: 44px;
+    height: 44px;
+    border: solid 2px white;
+    border-radius: 80px;
+    transition: all 0.3s;
+
+    &:after {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font-size: 1rem;
+    }
+
+    &:hover {
+      background: rgba(white, 0.3);
+    }
   }
 
   .swiper-pagination {

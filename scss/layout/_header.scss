@@ -8,9 +8,21 @@
   color: white;
 
   @include desktop {
-    position: relative;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 9999;
+    width: 100%;
+    height: 96px;
     flex-direction: row-reverse;
     padding: 0 0.5rem;
+  }
+
+  .container {
+    @include desktop {
+      margin-left: auto;
+      margin-right: 0;
+    }
   }
 }
 
@@ -70,6 +82,10 @@
   position: relative;
   display: flex;
   justify-content: center;
+
+  @include desktop {
+    position: initial;
+  }
 }
 
 .logo {
@@ -89,13 +105,11 @@
   }
 
   @include desktop {
-    position: relative;
-    top: initial;
-    left: initial;
+    width: 120px;
+    height: 120px;
+    top: 0;
+    left: 1rem;
     transform: initial;
-
-    width: 96px;
-    height: 96px;
   }
 
   img {

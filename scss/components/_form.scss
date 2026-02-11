@@ -54,6 +54,10 @@
   padding: 0.5rem;
   cursor: pointer;
 
+  @include desktop {
+    width: 100%;
+  }
+
   &:has(input:checked) {
     border-color: $primary;
     background-color: rgba($primary, 70%);

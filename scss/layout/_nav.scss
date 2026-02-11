@@ -5,11 +5,9 @@
 
   @include desktop {
     display: none;
-
     position: absolute;
     top: 100%;
     left: 0;
-    z-index: 9999;
   }
 
   ul {
@@ -30,6 +28,12 @@
     @include desktop {
       flex-direction: column;
       gap: 16px;
+    }
+  }
+
+  .container {
+    @include desktop {
+      margin: 0 auto;
     }
   }
 
