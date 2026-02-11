@@ -20,7 +20,8 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 40px 0;
+    // padding: 40px 0;
+    padding: 32px 0;
 
     @include wide {
       padding: 20px 0;
@@ -43,7 +44,7 @@
     padding: 8px 24px;
     color: white;
     font-weight: 700;
-    font-size: 1.5rem;
+    font-size: 1.25rem;
     outline: none;
     text-align: center;
 

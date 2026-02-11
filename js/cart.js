@@ -10,6 +10,7 @@ function showAlert(type, onConfirm = null) {
     deleteSuccess: { title: "已刪除成功", icon: "success", text: "" },
     couponSuccess: { title: "已套用優惠", icon: "success", text: "" },
     couponError: { title: "優惠套用失敗", icon: "error", text: "請確認優惠券代碼" },
+    updateSuccess: { title: "會員資料已更新", icon: "success", text: "" },
 
     deleteCheck: {
       title: "確定要刪除嗎？",
@@ -79,28 +80,29 @@ function updateCartCount() {
   const currentItems = tableBody.querySelectorAll("tr").length;
   totalCountDisplay.textContent = currentItems;
 }
+if (tableBody) {
+  // 2. 監聽點擊事件
+  tableBody.addEventListener("click", function (e) {
+    // 檢查點擊的是否為刪除按鈕 (請確保按鈕有 class="btn-delete")
+    if (e.target && e.target.closest(".btn-delete")) {
+      const targetRow = e.target.closest("tr");
 
-// 2. 監聽點擊事件
-tableBody.addEventListener("click", function (e) {
-  // 檢查點擊的是否為刪除按鈕 (請確保按鈕有 class="btn-delete")
-  if (e.target && e.target.closest(".btn-delete")) {
-    const targetRow = e.target.closest("tr");
+      // 步驟一：呼叫「詢問確認」彈窗
+      showAlert("deleteCheck", function () {
+        // 使用者點擊確認後執行：
+        // 1. 移除該列資料
+        targetRow.remove();
 
-    // 步驟一：呼叫「詢問確認」彈窗
-    showAlert("deleteCheck", function () {
-      // 使用者點擊確認後執行：
-      // 1. 移除該列資料
-      targetRow.remove();
+        // 2. 更新上方顯示的總數量
+        updateCartCount();
 
-      // 2. 更新上方顯示的總數量
-      updateCartCount();
-
-      // 3. 步驟二：顯示「已刪除成功」彈窗
-      // 注意：這裡不傳入第二個參數，因為成功提示後通常不需再做額外動作
-      showAlert("deleteSuccess");
-    });
-  }
-});
+        // 3. 步驟二：顯示「已刪除成功」彈窗
+        // 注意：這裡不傳入第二個參數，因為成功提示後通常不需再做額外動作
+        showAlert("deleteSuccess");
+      });
+    }
+  });
+}
 
 document.querySelectorAll('input[name="delivery-method"]').forEach((radio) => {
   radio.addEventListener("change", function () {
@@ -124,7 +126,7 @@ document.querySelectorAll('input[name="delivery-method"]').forEach((radio) => {
 document.addEventListener("DOMContentLoaded", function () {
   const cartList = document.querySelector(".cart-items");
   const countDisplay = document.querySelector(".cart-count"); // 頂部數字
-  const totalPriceDisplay = document.querySelector(".total-price"); // 底部小計數字
+  const totalPriceDisplay = document.querySelector(".offcanvas .total-price"); // 底部小計數字
 
   // 更新總計與數量 ---
   function updateCartTotals() {

@@ -49,8 +49,8 @@
     position: absolute;
     right: 0;
     bottom: 0;
-    width: 437px;
-    height: 364px;
+    width: 398px;
+    height: 331px;
     background: url("../images/about-bg.png") no-repeat;
     background-size: contain;
     z-index: 0;
@@ -73,10 +73,11 @@
 
   .img-box {
     width: 100%;
-    max-width: 782px;
+    max-width: 596px;
 
     @include desktop {
       display: none;
+      max-width: none;
     }
 
     @include tablet-landscape {
@@ -114,17 +115,18 @@
     position: relative;
     width: 100%;
     height: auto;
+    min-height: 396px;
     padding: 2rem 3rem;
     display: flex;
     justify-content: space-between;
     flex-direction: column;
     gap: 1.5rem;
-    font-size: 1.5rem;
+    font-size: 1.125rem;
     font-weight: 700;
 
     background: url("../images/about-block-bg.png") white no-repeat;
     background-size: cover;
-    background-position: 0 0;
+    background-position: center;
 
     @include wide-xl {
       font-size: 1.125rem;

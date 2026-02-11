@@ -7,13 +7,13 @@ collapseItem.addEventListener("click", () => {
 
 // 根據當前路徑，在nav上顯示active
 document.addEventListener("DOMContentLoaded", function () {
-  // 1. 取得麵包屑最後一項的文字
+  // 取得麵包屑最後一項的文字
   const breadcrumbItems = document.querySelectorAll(".breadcrumb-block li");
   if (breadcrumbItems.length === 0) return;
 
   const lastBreadcrumbText = breadcrumbItems[breadcrumbItems.length - 1].textContent.trim();
 
-  // 2. 遍歷導覽列中的每一個 nav-link
+  // 遍歷導覽列中的每一個 nav-link
   const navLinks = document.querySelectorAll(".nav .nav-link");
 
   navLinks.forEach((link) => {
@@ -22,6 +22,16 @@ document.addEventListener("DOMContentLoaded", function () {
     const linkText = link.textContent.trim();
 
     if (linkTitle === lastBreadcrumbText || linkText === lastBreadcrumbText) {
+      // 4. 加上 active class
+      link.classList.add("active");
+    }
+  });
+
+  // 會員選單
+  const sidebarLink = document.querySelectorAll(".sidebar-list .link");
+  sidebarLink.forEach((link) => {
+    const linkText = link.textContent.trim();
+    if (linkText === lastBreadcrumbText) {
       // 4. 加上 active class
       link.classList.add("active");
     }

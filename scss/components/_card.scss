@@ -45,12 +45,16 @@
 
   .product-title,
   .article-title {
-    font-size: 1.5rem;
+    font-size: 1.125rem;
     font-weight: 900;
     width: 100%;
     white-space: nowrap;
     overflow: hidden;
-    text-overflow: ellipsis; /* 省略號 ... */
+    text-overflow: ellipsis;
+
+    @include desktop {
+      font-size: 1.5rem;
+    }
   }
 
   .info-box {
@@ -59,8 +63,12 @@
     align-items: center;
 
     .sort {
-      font-size: 1.125rem;
+      font-size: 1rem;
       font-weight: 700;
+
+      @include desktop {
+        font-size: 1.125rem;
+      }
     }
 
     .price-block {
@@ -71,14 +79,17 @@
     }
 
     .sale-price {
-      font-size: 1.5rem;
+      font-size: 1.125rem;
       font-weight: 900;
       color: $accent-darkBrown;
+
+      @include desktop {
+        font-size: 1.5rem;
+      }
     }
 
     .original-price {
       font-size: 1rem;
-      font-weight: 900;
       color: $gray-400;
       text-decoration: line-through;
     }
@@ -86,119 +97,10 @@
 
   .info-text {
     font-weight: 600;
-    font-size: 1.125rem;
+    font-size: 1rem;
     width: 100%;
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis; /* 省略號 ... */
   }
 }
-
-// .activity-item {
-//   position: relative;
-//   display: block;
-//   margin-bottom: 32px;
-//   overflow: hidden;
-
-//   .sort-tag {
-//     position: absolute;
-//     top: 0;
-//     right: 0;
-//     border-radius: 0 8px 0 8px;
-//   }
-
-//   .img-box {
-//     height: auto;
-//     border-radius: 15px 15px 0 0;
-//     border: solid 1px $gray-200;
-//     border-bottom: 0;
-//     overflow: hidden;
-
-//     img {
-//       width: 100%;
-//       height: 100%;
-//       object-fit: cover;
-//     }
-//   }
-
-//   .info {
-//     background: $white;
-//     padding: 16px 16px 60px;
-//     border-radius: 0 0 15px 15px;
-//     border: solid 1px $gray-200;
-//     border-top: 0;
-//     font-weight: 600;
-//   }
-
-//   a {
-//     color: $black;
-//     transition: all .3s;
-
-//     &:hover {
-//       transition: all .3s;
-
-//       .title {
-//         color: $primary;
-//       }
-//     }
-//   }
-
-//   .title {
-//     font-size: 20px;
-//     margin-bottom: 16px;
-//   }
-
-//   .km {
-//     margin-bottom: 12px;
-//   }
-
-//   .badge {
-//     display: inline-block;
-//     padding: 4px;
-//     border-radius: 4px;
-//     background: $accent-blue;
-//     color: $white;
-//   }
-
-//   .date {
-//     margin-bottom: 12px;
-//   }
-
-//   .location {
-//     margin-bottom: 32px;
-//   }
-
-//   .apply-btn {
-//     position: absolute;
-//     left: 16px;
-//     bottom: 16px;
-//     display: block;
-//     width: calc(100% - 32px);
-//     padding: 8px;
-//     background: $primary;
-//     color: $white;
-//     text-align: center;
-//     border-radius: 8px;
-//     transition: all .3s;
-//     z-index: 1;
-
-//     &:hover {
-//       background: scale-color($primary, $lightness: -30%);
-//       transition: all .3s;
-//     }
-
-//     &.disabled {
-//       background: $gray-400;
-//       color: $gray-900;
-//       pointer-events: none;
-//     }
-//   }
-
-//   .btn-black {
-//     position: absolute;
-//     left: 16px;
-//     bottom: 16px;
-//     display: block;
-//     width: calc(100% - 32px);
-//   }
-// }

@@ -26,14 +26,14 @@
       color: black;
     }
   }
-}
 
-// 區塊標題底色
-.block-title {
-  font-weight: 700;
-  padding: 8px;
-  background: rgba($primary, 10%);
-  color: $primary;
+  // 區塊標題底色
+  .block-title {
+    font-weight: 700;
+    padding: 8px;
+    background: rgba($primary, 10%);
+    color: $primary;
+  }
 }
 
 // 訂購優惠須知
