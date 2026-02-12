@@ -652,6 +652,57 @@ body {
   min-width: 120px;
 }
 
+.addr-county {
+  flex: 1 1 0 !important;
+  min-width: 120px;
+  padding: 8px 12px;
+  border-radius: 0;
+  display: block;
+  width: 100%;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #212529;
+  background-color: #fff;
+  background-image: url("../images/arrow.svg");
+  background-repeat: no-repeat;
+  background-position: right 0.75rem center;
+  background-size: 16px 12px;
+  border: 1px solid #ced4da;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+}
+
+.addr-distrcit {
+  flex: 1 1 0 !important;
+  min-width: 120px;
+  padding: 8px 12px;
+  border-radius: 0;
+  display: block;
+  width: 100%;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #212529;
+  background-color: #fff;
+  background-image: url("../images/arrow.svg");
+  background-repeat: no-repeat;
+  background-position: right 0.75rem center;
+  background-size: 16px 12px;
+  border: 1px solid #ced4da;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+}
+
+.addr-zip {
+  flex: 1 1 0 !important;
+  min-width: 120px;
+  padding: 8px 12px;
+  border-radius: 0;
+}
+
 .w-100 {
   width: 100%;
 }
@@ -828,6 +879,13 @@ body {
   .address-input {
     margin-top: 0;
   }
+}
+
+#twzipcode {
+  display: flex;
+  gap: 0.5rem;
+  width: 100%;
+  flex-wrap: wrap;
 }
 
 .block-title {

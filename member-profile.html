@@ -127,16 +127,11 @@
           <label class="form-label" for="address">宅配地址</label>
 
           <div class="address-group">
-
-            <select class="form-select flex-fill" id="address">
-              <option selected>請選擇縣市</option>
-              <option value="高雄市">高雄市</option>
-            </select>
-
-            <select class="form-select flex-fill" id="">
-              <option selected>請選擇區域</option>
-              <option value="大樹區">大樹區</option>
-            </select>
+            <div id="twzipcode">
+              <div data-role="county" data-style="addr-county"></div>
+              <div data-role="district" data-style="addr-district"></div>
+              <div data-role="zipcode" data-style="addr-zip"></div>
+            </div>
 
             <div class="address-input">
               <input class="form-control" id="address" placeholder="請輸入詳細地址">
@@ -305,6 +300,8 @@
     </div>
   </footer>
 
+  <script src="js/jquery-4.0.0.min.js"></script>
+  <script src="js/jquery.twzipcode-1.4.1.min.js"></script>
   <script src='js/bootstrap.js'></script>
   <script src='js/swiper-bundle.js'></script>
   <script src='js/swiper.js'></script>
