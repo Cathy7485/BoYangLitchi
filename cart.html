@@ -221,157 +221,156 @@
       </section>
 
 
-      <!-- 運送方式、付款方式 -->
-      <section class="flex-block">
-        <section class="flex-column-block">
-          <div class="form-title">運送方式</div>
-          <div class="block-title mb-0">
-            運送方式
-          </div>
+      <!-- 運送方式 -->
+      <section class="flex-column-block w-100">
+        <div class="form-title">運送方式</div>
+        <div class="block-title mb-0">
+          運送方式
+        </div>
 
-          <div class="form-input flex-block">
-            <label class="option-button">
-              <input type="radio" name="delivery-method" value="黑貓宅急便宅配" checked>
-              <div class="content">
-                <span class="option-card__text">黑貓宅急便</span>
-                <div class="payment-logo">
-                  <img src="images/black-cat.png" alt="黑貓">
-                </div>
+        <div class="form-input flex-block">
+          <label class="option-button">
+            <input type="radio" name="delivery-method" value="黑貓宅急便宅配" checked>
+            <div class="content">
+              <span class="option-card__text">黑貓宅急便</span>
+              <div class="payment-logo">
+                <img src="images/black-cat.png" alt="黑貓">
               </div>
-            </label>
-            <label class="option-button">
-              <input type="radio" name="delivery-method" value="自行取貨">
-              <div class="content">
-                <span class="option-card__text">自行取貨</span>
-                <div class="payment-logo">
-                  <img src="images/shopping-bag.png" alt="自行取貨">
-                </div>
+            </div>
+          </label>
+          <label class="option-button">
+            <input type="radio" name="delivery-method" value="自行取貨">
+            <div class="content">
+              <span class="option-card__text">自行取貨</span>
+              <div class="payment-logo">
+                <img src="images/shopping-bag.png" alt="自行取貨">
               </div>
-            </label>
+            </div>
+          </label>
+        </div>
+
+        <label class="checkbox-container text-end">
+          <input type="checkbox" id="sync-member"> 同訂購人
+        </label>
+
+        <!-- 宅配欄位 -->
+        <div id="delivery-time-section" class="flex-column-block w-100">
+          <div class="form-input">
+            <label class="form-label" for="coupon">配送時段</label>
+            <select class="form-select flex-fill" id="coupon">
+              <option selected>請選擇配送時段</option>
+              <option value="全天" selected>全天</option>
+              <option value="13時前">13時前</option>
+              <option value="14時～18時">14時～18時</option>
+            </select>
           </div>
 
-          <!-- 宅配欄位 -->
-          <div id="delivery-time-section" class="flex-column-block w-100">
-            <div class="form-input">
-              <label class="form-label" for="coupon">配送時段</label>
-              <select class="form-select flex-fill" id="coupon">
-                <option selected>請選擇配送時段</option>
-                <option value="全天" selected>全天</option>
-                <option value="13時前">13時前</option>
-                <option value="14時～18時">14時～18時</option>
-              </select>
-            </div>
+          <div class="block-title mb-0">收貨人資訊</div>
 
-            <div class="block-title mb-0">收貨人資訊</div>
-            <label class="checkbox-container text-end">
-              <input type="checkbox" id="sync-member"> 同訂購人
-            </label>
-
-            <div class="form-input">
-              <label class="form-label" for="pickup-name">取貨姓名<span class="is-required">*</span></label>
-              <input type="text" id="pickup-name" name="pickup-name" placeholder="取貨姓名">
-            </div>
-            <div class="form-input">
-              <label class="form-label" for="pickup-phone">連絡電話<span class="is-required">*</span></label>
-              <input type="tel" id="pickup-phone" name="pickup-phone" placeholder="請輸入手機號碼，範例：0912-345-678">
-            </div>
+          <div class="form-input">
+            <label class="form-label" for="pickup-name">取貨姓名<span class="is-required">*</span></label>
+            <input type="text" id="pickup-name" name="pickup-name" placeholder="取貨姓名">
           </div>
+          <div class="form-input">
+            <label class="form-label" for="pickup-phone">連絡電話<span class="is-required">*</span></label>
+            <input type="tel" id="pickup-phone" name="pickup-phone" placeholder="請輸入手機號碼，範例：0912-345-678">
+          </div>
+          <div class="form-input baseline">
+            <label class="form-label" for="pickup-phone">配送地址<span class="is-required">*</span></label>
+            <div class="address-group">
+              <div id="twzipcode">
+                <div data-role="county" data-style="addr-county"></div>
+                <div data-role="district" data-style="addr-district"></div>
+                <div data-role="zipcode" data-style="addr-zip" class="form-control d-none"></div>
+              </div>
 
-          <!-- 自行取貨欄位 -->
-          <div id="address-section" class="flex-column-block w-100" style="display: none;">
-            <div class="notice-text">
-              請注意！自行取貨僅開放 六、日，需與農場先預約時間！
-            </div>
-            <div class="block-title mb-0">取貨人資訊</div>
-            <div class="form-input">
-              <label class="form-label" for="pickup-name">取貨姓名<span class="is-required">*</span></label>
-              <input type="text" id="pickup-name" name="pickup-name" placeholder="取貨姓名">
-            </div>
-            <div class="form-input">
-              <label class="form-label" for="pickup-phone">連絡電話<span class="is-required">*</span></label>
-              <input type="tel" id="pickup-phone" name="pickup-phone" placeholder="請輸入手機號碼，範例：0912-345-678">
-            </div>
-            <div class="form-input">
-              <label class="form-label" for="pickup-phone">配送地址<span class="is-required">*</span></label>
-              <div class="address-group">
-                <div id="twzipcode">
-                  <div data-role="county" data-style="addr-county"></div>
-                  <div data-role="district" data-style="addr-district"></div>
-                  <div data-role="zipcode" data-style="addr-zip" class="form-control d-none"></div>
-                </div>
-
-                <div class="address-input">
-                  <input class="form-control" id="address" placeholder="請輸入詳細地址">
-                </div>
+              <div class="address-input">
+                <input class="form-control" id="address" placeholder="請輸入詳細地址">
               </div>
             </div>
           </div>
-        </section>
+        </div>
 
-        <!-- 付款方式 -->
-        <section class="flex-column-block">
-          <div class="form-title">付款方式</div>
-          <div class="block-title mb-0">
-            付款方式
+        <!-- 自行取貨欄位 -->
+        <div id="address-section" class="flex-column-block w-100" style="display: none;">
+          <div class="notice-text">
+            請注意！自行取貨僅開放 六、日，需與農場先預約時間！
           </div>
+          <div class="block-title mb-0">取貨人資訊</div>
+          <div class="form-input">
+            <label class="form-label" for="pickup-name">取貨姓名<span class="is-required">*</span></label>
+            <input type="text" id="pickup-name" name="pickup-name" placeholder="取貨姓名">
+          </div>
+          <div class="form-input">
+            <label class="form-label" for="pickup-phone">連絡電話<span class="is-required">*</span></label>
+            <input type="tel" id="pickup-phone" name="pickup-phone" placeholder="請輸入手機號碼，範例：0912-345-678">
+          </div>
+        </div>
+      </section>
 
-          <div class="form-input flex-block option-button-block">
-            <label class="option-button">
-              <input type="radio" name="payment-method" value="信用卡" checked>
-              <div class="content">
-                <span class="option-card__text">信用卡</span>
-                <div class="payment-logo">
-                  <img src="images/black-cat.png" alt="信用卡">
-                </div>
+      <!-- 付款方式 -->
+      <section class="flex-column-block w-100">
+        <div class="form-title">付款方式</div>
+        <div class="block-title mb-0">
+          付款方式
+        </div>
+
+        <div class="form-input flex-block option-button-block">
+          <label class="option-button">
+            <input type="radio" name="payment-method" value="信用卡" checked>
+            <div class="content">
+              <span class="option-card__text">信用卡</span>
+              <div class="payment-logo">
+                <img src="images/black-cat.png" alt="信用卡">
               </div>
-            </label>
-            <label class="option-button">
-              <input type="radio" name="payment-method" value="黑貓貨到付款">
-              <div class="content">
-                <span class="option-card__text">黑貓貨到付款</span>
-                <div class="payment-logo">
-                  <img src="images/shopping-bag.png" alt="黑貓貨到付款">
-                </div>
+            </div>
+          </label>
+          <label class="option-button">
+            <input type="radio" name="payment-method" value="黑貓貨到付款">
+            <div class="content">
+              <span class="option-card__text">黑貓貨到付款</span>
+              <div class="payment-logo">
+                <img src="images/shopping-bag.png" alt="黑貓貨到付款">
               </div>
-            </label>
-            <label class="option-button">
-              <input type="radio" name="payment-method" value="虛擬ATM">
-              <div class="content">
-                <span class="option-card__text">虛擬ATM</span>
-                <div class="payment-logo">
-                  <img src="images/bank.png" alt="虛擬ATM">
-                </div>
+            </div>
+          </label>
+          <label class="option-button">
+            <input type="radio" name="payment-method" value="虛擬ATM">
+            <div class="content">
+              <span class="option-card__text">虛擬ATM</span>
+              <div class="payment-logo">
+                <img src="images/bank.png" alt="虛擬ATM">
               </div>
-            </label>
-            <label class="option-button">
-              <input type="radio" name="payment-method" value="LINE PAY">
-              <div class="content">
-                <span class="option-card__text">LINE PAY</span>
-                <div class="payment-logo">
-                  <img src="images/line-pay.png" alt="LINE PAY">
-                </div>
+            </div>
+          </label>
+          <label class="option-button">
+            <input type="radio" name="payment-method" value="LINE PAY">
+            <div class="content">
+              <span class="option-card__text">LINE PAY</span>
+              <div class="payment-logo">
+                <img src="images/line-pay.png" alt="LINE PAY">
               </div>
-            </label>
-            <label class="option-button">
-              <input type="radio" name="payment-method" value="超商代碼繳費">
-              <div class="content">
-                <span class="option-card__text">超商代碼繳費</span>
-                <div class="payment-logo">
-                  <img src="images/code-phone.png" alt="超商代碼繳費">
-                </div>
+            </div>
+          </label>
+          <label class="option-button">
+            <input type="radio" name="payment-method" value="超商代碼繳費">
+            <div class="content">
+              <span class="option-card__text">超商代碼繳費</span>
+              <div class="payment-logo">
+                <img src="images/code-phone.png" alt="超商代碼繳費">
               </div>
-            </label>
-            <label class="option-button">
-              <input type="radio" name="payment-method" value="超商條碼繳費">
-              <div class="content">
-                <span class="option-card__text">超商條碼繳費</span>
-                <div class="payment-logo">
-                  <img src="images/barcode.png" alt="超商條碼繳費">
-                </div>
+            </div>
+          </label>
+          <label class="option-button">
+            <input type="radio" name="payment-method" value="超商條碼繳費">
+            <div class="content">
+              <span class="option-card__text">超商條碼繳費</span>
+              <div class="payment-logo">
+                <img src="images/barcode.png" alt="超商條碼繳費">
               </div>
-            </label>
-          </div>
-        </section>
+            </div>
+          </label>
+        </div>
       </section>
 
       <hr>
@@ -528,6 +527,7 @@
 
   <script src="js/jquery-4.0.0.min.js"></script>
   <script src="js/jquery.twzipcode-1.4.1.min.js"></script>
+  <script src="js/twzipcode.js"></script>
   <script src='js/bootstrap.js'></script>
   <script src='js/swiper-bundle.js'></script>
   <script src='js/swiper.js'></script>

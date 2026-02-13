@@ -3,6 +3,10 @@
   align-items: center;
   gap: 1rem;
 
+  &.baseline {
+    align-items: baseline;
+  }
+
   @include tablet-landscape {
     align-items: flex-start;
     flex-direction: column;
@@ -136,5 +140,5 @@
   display: flex;
   gap: 0.5rem;
   width: 100%;
-  flex-wrap: wrap;
+  // flex-wrap: wrap;
 }

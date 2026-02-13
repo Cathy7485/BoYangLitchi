@@ -37,14 +37,13 @@
 
 .flex-fill {
   flex: 1 1 0 !important; /* 讓上排三個元件等寬分配剩餘空間 */
-  min-width: 120px;
+  min-width: 33%;
 }
 
 // ------------------------------------
 // TWzipcode樣式
 .addr-county {
   flex: 1 1 0 !important;
-  min-width: 120px;
   padding: 8px 12px;
   border-radius: 0;
 
@@ -67,7 +66,6 @@
 
 .addr-distrcit {
   flex: 1 1 0 !important;
-  min-width: 120px;
   padding: 8px 12px;
   border-radius: 0;
 
@@ -91,7 +89,6 @@
 // 鄉鎮市區
 .addr-zip {
   flex: 1 1 0 !important;
-  min-width: 120px;
   padding: 8px 12px;
   border-radius: 0;
 }
@@ -120,11 +117,34 @@
     color: white;
   }
 
-  input {
-    width: 32px;
-    height: 32px;
-    transform: scale(1.5);
-    margin-left: 0.5rem;
+  input[type="radio"] {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 24px;
+    height: 24px;
+    max-width: 24px;
+    padding: 0;
+    flex-shrink: 0;
+    border: 2px solid $primary;
+    border-radius: 50%;
+    background: white;
+    position: relative;
+
+    &:checked {
+      background-color: white;
+      &::after {
+        content: "";
+        display: inline-block;
+        width: 12px;
+        height: 12px;
+        background: $primary;
+        border-radius: 50%;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+      }
+    }
   }
 
   .payment-logo {
@@ -140,6 +160,8 @@
   }
 
   .content {
+    flex: 1;
+    min-width: 0;
     width: 100%;
     display: flex;
     justify-content: space-between;
