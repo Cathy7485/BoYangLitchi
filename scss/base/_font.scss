@@ -1,8 +1,13 @@
 @font-face {
   font-family: "Noto Serif TC";
-  src: url("../font/NotoSerifTC-VariableFont_wght.ttf") format("truetype");
+  src:
+    local("Noto Serif TC"),
+    local("NotoSerifTC-Regular"),
+    url("../font/NotoSerifTC-VariableFont_wght.woff2") format("woff2-variations"),
+    /* 針對變體字體的格式宣告 */ url("../font/NotoSerifTC-VariableFont_wght.woff2") format("woff2"); /* 備用宣告，確保舊版瀏覽器相容 */
 
   font-weight: 100 900;
   font-style: normal;
+
   font-display: swap;
 }

@@ -207,7 +207,7 @@ img {
 
 @font-face {
   font-family: "Noto Serif TC";
-  src: url("../font/NotoSerifTC-VariableFont_wght.ttf") format("truetype");
+  src: local("Noto Serif TC"), local("NotoSerifTC-Regular"), url("../font/NotoSerifTC-VariableFont_wght.woff2") format("woff2-variations"), url("../font/NotoSerifTC-VariableFont_wght.woff2") format("woff2"); /* 備用宣告，確保舊版瀏覽器相容 */
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -217,7 +217,7 @@ body {
   font-size: 1.125rem;
   font-weight: 600;
   color: #1e1e1e;
-  background: url(../images/block-bg.png) #fff no-repeat;
+  background: url(../images/block-bg.webp) #fff no-repeat;
   background-position: center;
   background-size: cover;
 }
@@ -733,10 +733,22 @@ body {
   transform: scale(1.5);
   margin-left: 0.5rem;
 }
+.option-button .payment-logo {
+  width: 26px;
+  height: 26px;
+  flex-shrink: 0;
+}
+.option-button .payment-logo img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
 .option-button .content {
   width: 100%;
   display: flex;
   justify-content: space-between;
+  align-items: center;
   padding: 0;
   gap: 0.5rem;
 }
@@ -1638,7 +1650,7 @@ body {
   bottom: 0;
   width: 398px;
   height: 331px;
-  background: url("../images/about-bg.png") no-repeat;
+  background: url("../images/about-bg.webp") no-repeat;
   background-size: contain;
   z-index: 0;
 }
@@ -1718,7 +1730,7 @@ body {
   gap: 1.5rem;
   font-size: 1.125rem;
   font-weight: 700;
-  background: url("../images/about-block-bg.png") white no-repeat;
+  background: url("../images/about-block-bg.webp") white no-repeat;
   background-size: cover;
   background-position: center;
 }
