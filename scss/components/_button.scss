@@ -134,12 +134,17 @@
   font-weight: 700;
   color: $primary;
   border: solid 1px $primary;
+  word-break: keep-all;
   background: white;
+
+  @include tablet-portrait {
+    width: 45%;
+  }
 }
 
 .btns-block {
   width: 100%;
-  max-width: 80%;
+  max-width: 90%;
   display: flex;
   justify-content: center;
   align-items: center;

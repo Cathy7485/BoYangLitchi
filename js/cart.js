@@ -11,6 +11,7 @@ function showAlert(type, onConfirm = null) {
     couponSuccess: { title: "已套用優惠", icon: "success", text: "" },
     couponError: { title: "優惠套用失敗", icon: "error", text: "請確認優惠券代碼" },
     updateSuccess: { title: "會員資料已更新", icon: "success", text: "" },
+    logoutSuccess: { title: "已登出", icon: "success", text: "" },
 
     deleteCheck: {
       title: "確定要刪除嗎？",

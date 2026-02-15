@@ -1,6 +1,13 @@
 .table {
   margin-bottom: 0;
 
+  thead {
+    tr {
+      background: rgba(0, 55, 58, 0.1);
+      color: #00373a;
+    }
+  }
+
   th {
     width: calc(100% / 5);
     color: $secondary;
@@ -14,6 +21,15 @@
       text-align: right;
     }
   }
+
+  > :not(:first-child) {
+    border-top: none;
+  }
+
+  tr:nth-child(even) {
+    background-color: #fafafa;
+  }
+
   td {
     text-align: center;
 
@@ -76,8 +92,6 @@
     }
 
     tr {
-      margin-bottom: 10px;
-
       @include desktop {
         display: inline-block;
         width: 50%;

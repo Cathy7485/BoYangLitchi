@@ -1,9 +1,16 @@
 .footer {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
   background: $primary;
   background-position: center;
   color: $white;
   padding-top: 64px;
   padding-bottom: 16px;
+
+  @include desktop {
+    padding-bottom: 64px;
+  }
 
   ul {
     list-style: none;
@@ -31,20 +38,18 @@
     }
   }
 
+  &-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.5rem;
+  }
+
   &-left {
     display: flex;
     align-items: center;
     flex-direction: column;
     gap: 24px;
-
-    @include desktop {
-      margin-bottom: 32px;
-      margin-right: 32px;
-    }
-
-    @include tablet-landscape {
-      margin-right: 0;
-    }
   }
 
   &-logo {
@@ -98,7 +103,6 @@
   text-align: center;
 
   @include desktop {
-    font-size: 13px;
     text-align: center;
 
     > span {
