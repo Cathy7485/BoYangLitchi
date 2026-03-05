@@ -105,22 +105,42 @@ if (tableBody) {
   });
 }
 
-document.querySelectorAll('input[name="delivery-method"]').forEach((radio) => {
-  radio.addEventListener("change", function () {
-    const timeSection = document.getElementById("delivery-time-section");
-    const addressSection = document.getElementById("address-section");
+const updateDeliveryUI = () => {
+  const activeRadio = document.querySelector('input[name="delivery-method"]:checked');
+  if (!activeRadio) return;
 
-    if (this.value === "自行取貨") {
-      // 顯示地址，隱藏時段
-      timeSection.style.display = "none";
-      addressSection.style.display = "flex";
-    } else {
-      // 顯示時段，隱藏地址
-      timeSection.style.display = "flex";
-      addressSection.style.display = "none";
-    }
-  });
+  const timeSection = document.getElementById("delivery-time-section");
+  const addressSection = document.getElementById("address-section");
+
+  // 購物車頁面 - 同訂購人選項邏輯
+  const sharedCheckbox = document.getElementById("shared-checkbox");
+  const slotCheckboxDelivery = document.querySelector(".slot-checkbox.delivery");
+  const slotCheckboxAddress = document.querySelector(".slot-checkbox.address");
+
+  if (activeRadio.value === "自行取貨" && sharedCheckbox) {
+    // 顯示地址，隱藏時段
+    timeSection.style.display = "none";
+    addressSection.style.display = "flex";
+
+    sharedCheckbox.style.display = "block"; // 顯示同訂購人選項
+    slotCheckboxAddress.appendChild(sharedCheckbox);
+  } else {
+    // 顯示時段，隱藏地址
+    timeSection.style.display = "flex";
+    addressSection.style.display = "none";
+
+    sharedCheckbox.style.display = "block"; // 顯示同訂購人選項
+    slotCheckboxDelivery.appendChild(sharedCheckbox);
+  }
+};
+
+document.querySelectorAll('input[name="delivery-method"]').forEach((radio) => {
+  radio.addEventListener("change", updateDeliveryUI);
 });
+
+// 初始化 顯示同訂購人選項
+document.addEventListener("DOMContentLoaded", updateDeliveryUI);
+
 // --------------------------------
 
 // 右側購物車收合選單內的邏輯

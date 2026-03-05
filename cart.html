@@ -253,9 +253,11 @@
           </label>
         </div>
 
-        <label class="checkbox-container text-end">
-          <input type="checkbox" id="sync-member"> 同訂購人
-        </label>
+        <div id="shared-checkbox" style="display: none;" ->
+          <label class="checkbox-container">
+            <input type="checkbox" id="sync-member"> 同訂購人
+          </label>
+        </div>
 
         <!-- 宅配欄位 -->
         <div id="delivery-time-section" class="flex-column-block w-100">
@@ -270,6 +272,8 @@
           </div>
 
           <div class="block-title mb-0">收貨人資訊</div>
+
+          <div class="slot-checkbox delivery"></div>
 
           <div class="form-input">
             <label class="form-label" for="pickup-name">取貨姓名<span class="is-required">*</span></label>
@@ -301,6 +305,9 @@
             請注意！自行取貨僅開放 六、日，需與農場先預約時間！
           </div>
           <div class="block-title mb-0">取貨人資訊</div>
+
+          <div class="slot-checkbox address"></div>
+
           <div class="form-input">
             <label class="form-label" for="pickup-name">取貨姓名<span class="is-required">*</span></label>
             <input type="text" id="pickup-name" name="pickup-name" placeholder="取貨姓名">
