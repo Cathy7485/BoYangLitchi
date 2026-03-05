@@ -143,6 +143,31 @@ document.addEventListener("DOMContentLoaded", updateDeliveryUI);
 
 // --------------------------------
 
+// 顯示轉帳/匯款的注意文字
+function handlePaymentChange() {
+  const selectedPayment = document.querySelector('input[name="payment-method"]:checked');
+  const noticeText = document.querySelector(".notice-text.payment");
+
+  if (!noticeText) return;
+
+  // 如果選轉帳/匯款，要顯示注意文字
+  if (selectedPayment && selectedPayment.value === "轉帳/匯款") {
+    noticeText.style.display = "block";
+  } else {
+    noticeText.style.display = "none";
+  }
+}
+
+// 監聽事件付款選項
+document.querySelectorAll('input[name="payment-method"]').forEach((radio) => {
+  radio.addEventListener("change", handlePaymentChange);
+});
+
+// 初始化
+document.addEventListener("DOMContentLoaded", handlePaymentChange);
+
+// --------------------------------
+
 // 右側購物車收合選單內的邏輯
 document.addEventListener("DOMContentLoaded", function () {
   const cartList = document.querySelector(".cart-items");

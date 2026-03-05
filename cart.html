@@ -328,7 +328,34 @@
 
         <div class="form-input flex-block option-button-block">
           <label class="option-button">
-            <input type="radio" name="payment-method" value="信用卡" checked>
+            <input type="radio" name="payment-method" value="超商代碼繳費" checked>
+            <div class="content">
+              <span class="option-card__text">超商代碼繳費</span>
+              <div class="payment-logo">
+                <img src="images/code-phone.png" alt="超商代碼繳費">
+              </div>
+            </div>
+          </label>
+          <label class="option-button">
+            <input type="radio" name="payment-method" value="轉帳/匯款">
+            <div class="content">
+              <span class="option-card__text">轉帳/匯款</span>
+              <div class="payment-logo">
+                <img src="images/bank.png" alt="轉帳/匯款">
+              </div>
+            </div>
+          </label>
+          <label class="option-button">
+            <input type="radio" name="payment-method" value="超商條碼繳費">
+            <div class="content">
+              <span class="option-card__text">超商條碼繳費</span>
+              <div class="payment-logo">
+                <img src="images/barcode.png" alt="超商條碼繳費">
+              </div>
+            </div>
+          </label>
+          <label class="option-button">
+            <input type="radio" name="payment-method" value="信用卡">
             <div class="content">
               <span class="option-card__text">信用卡</span>
               <div class="payment-logo">
@@ -346,15 +373,6 @@
             </div>
           </label>
           <label class="option-button">
-            <input type="radio" name="payment-method" value="虛擬ATM">
-            <div class="content">
-              <span class="option-card__text">虛擬ATM</span>
-              <div class="payment-logo">
-                <img src="images/bank.png" alt="虛擬ATM">
-              </div>
-            </div>
-          </label>
-          <label class="option-button">
             <input type="radio" name="payment-method" value="LINE PAY">
             <div class="content">
               <span class="option-card__text">LINE PAY</span>
@@ -363,24 +381,10 @@
               </div>
             </div>
           </label>
-          <label class="option-button">
-            <input type="radio" name="payment-method" value="超商代碼繳費">
-            <div class="content">
-              <span class="option-card__text">超商代碼繳費</span>
-              <div class="payment-logo">
-                <img src="images/code-phone.png" alt="超商代碼繳費">
-              </div>
-            </div>
-          </label>
-          <label class="option-button">
-            <input type="radio" name="payment-method" value="超商條碼繳費">
-            <div class="content">
-              <span class="option-card__text">超商條碼繳費</span>
-              <div class="payment-logo">
-                <img src="images/barcode.png" alt="超商條碼繳費">
-              </div>
-            </div>
-          </label>
+        </div>
+
+        <div class="notice-text payment" style="display: none;">
+          請在下方訂單備註區，備註您的轉帳/匯款，帳號末五碼！ 需1 ～ 2工作天確認入帳，可於查詢訂單處得知付款結果。
         </div>
       </section>
 
