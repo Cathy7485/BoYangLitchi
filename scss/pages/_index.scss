@@ -7,7 +7,114 @@
 .index-main {
   display: flex;
   flex-direction: column;
-  gap: 7.5rem;
+  gap: 5.5rem;
+
+  &.content {
+    padding-top: 0;
+
+    @include tablet-landscape {
+      width: 100%;
+    }
+  }
+
+  .container {
+    display: flex;
+    flex-direction: column;
+    gap: 5.5rem;
+
+    @include tablet-landscape {
+      width: calc(100% - 3rem);
+    }
+  }
+}
+
+.news-block {
+  position: relative;
+  background: url("/images/noise.png") repeat #002e30 center / 40px 40px;
+  color: white;
+  padding: 5.375rem 0;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    display: block;
+    width: 30rem;
+    height: 30rem;
+    background: url("/images/news-bg01.png") no-repeat top left/contain;
+    pointer-events: none;
+
+    @include desktop {
+      width: 20rem;
+      height: 20rem;
+      top: 1.5rem;
+      transform: initial;
+    }
+  }
+
+  &::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    display: block;
+    width: 20rem;
+    height: 20rem;
+    background: url("/images/news-bg02.png") no-repeat top left/contain;
+    pointer-events: none;
+  }
+
+  .container {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .line-bg {
+    position: absolute;
+    width: 92%;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.2);
+    display: block;
+
+    &.top {
+      top: 1.75rem;
+      right: 0;
+      width: 70%;
+    }
+
+    &.bottom {
+      left: 0;
+      bottom: 1.75rem;
+    }
+  }
+}
+
+.block-article {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+
+  .more-btn {
+    display: inline-block;
+    margin: 0 auto;
+    min-width: 155px;
+    padding: 8px 16px;
+    background: $accent-green;
+    color: $black;
+    font-weight: 700;
+    text-align: center;
+    transition: all 0.3s;
+
+    &:hover {
+      background: $primary;
+      color: white;
+    }
+  }
 }
 
 .about-block {

@@ -151,3 +151,18 @@
   margin: 5rem auto 0;
   gap: 1rem;
 }
+
+// 商品內頁規格按鈕
+
+.sort-btn {
+  padding: 0.25rem;
+  background: transparent;
+  border: solid 2px $primary;
+  border-radius: 0.5rem;
+  font-weight: 600;
+
+  &.active {
+    background: $primary;
+    color: $white;
+  }
+}

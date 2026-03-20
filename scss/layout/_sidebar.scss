@@ -31,6 +31,14 @@
   transition: background-color 0.3s;
   cursor: pointer;
 
+  &.line {
+    background-color: #06c755;
+
+    &:hover {
+      background-color: $primary;
+    }
+  }
+
   &.cart {
     background-color: $accent-yellow;
   }

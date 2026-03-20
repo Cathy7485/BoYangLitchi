@@ -244,3 +244,22 @@ if (plusBtn) {
     qtyInput.value = currentValue + 1;
   });
 }
+
+// 商品頁面規格選擇
+const sortSelect = document.getElementById("sort-select");
+const sortBtns = document.querySelectorAll(".sort-btn");
+
+if (sortSelect) {
+  sortSelect.addEventListener("click", (e) => {
+    const btn = e.target.closest(".sort-btn");
+
+    if (!btn) return;
+
+    if (sortBtns) {
+      sortBtns.forEach((item) => item.classList.remove("active"));
+    }
+    btn.classList.add("active");
+
+    // console.log(btn.innerText);
+  });
+}

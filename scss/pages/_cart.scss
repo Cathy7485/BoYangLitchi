@@ -71,6 +71,7 @@
     justify-content: space-between;
     flex-direction: column;
     gap: 1.25rem;
+    margin-top: 1.25rem;
 
     @include desktop {
       width: 100%;
@@ -118,10 +119,25 @@
 }
 
 .notice-text {
+  display: flex;
+  align-items: center;
   padding: 0.5rem;
   background: rgba($accent-darkRed, 0.85);
   font-size: 1rem;
   color: white;
+}
+
+.line-logo-btn {
+  display: inline-block;
+  width: 1.5rem;
+  height: 1.5rem;
+  margin: 0 0.5rem;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
 }
 
 .coupon-block {
@@ -135,6 +151,13 @@
     max-width: 74px;
     font-size: 1.125rem;
   }
+}
+
+// 購物車最下方備註區塊
+.cart-notice-block {
+  padding: 1rem;
+  background: rgb(227 233 233 / 20%);
+  line-height: 1.5;
 }
 
 // --------------------------------

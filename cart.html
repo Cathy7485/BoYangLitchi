@@ -50,7 +50,7 @@
       <div class='container'>
         <ul class='inner'>
           <li class='nav-item'>
-            <a class='nav-link' href='about-us.html' title='關於我們'>關於我們</a>
+            <a class='nav-link' href='news.html' title="最新消息">最新消息</a>
           </li>
           <li class='nav-item'>
             <a class='nav-link' href='article.html' title='果園日常'>果園日常</a>
@@ -62,7 +62,7 @@
             <a class='nav-link transparent' href='#' title='排版用'>排版用的</a>
           </li>
           <li class='nav-item'>
-            <a class='nav-link' href='contact.html' title='聯絡我們'>聯絡我們</a>
+            <a class='nav-link' href='about-us.html' title='關於我們'>關於我們</a>
           </li>
           <li class='nav-item'>
             <a class='nav-link' href='faq.html' title='常見問題'>常見問題 </a>
@@ -105,10 +105,11 @@
       <table class="table table-rwd column mt-3">
         <thead>
           <tr class="table-head">
-            <th colspan="5">訂單內容</th>
+            <th colspan="6">訂單內容</th>
           </tr>
           <tr>
             <th scope="col">品名</th>
+            <th scope="col">規格</th>
             <th scope="col">數量</th>
             <th scope="col">單價</th>
             <th scope="col">總價</th>
@@ -118,6 +119,7 @@
         <tbody>
           <tr>
             <td data-title="品名" scope="row">大樹玉荷包【頂級禮盒】</td>
+            <td data-title="規格">五斤</td>
             <td data-title="數量">1</td>
             <td data-title="單價">NT$1,200</td>
             <td data-title="總價">NT$1,200</td>
@@ -131,6 +133,7 @@
           </tr>
           <tr>
             <td data-title="品名" scope="row">大樹玉荷包【特級禮盒】</td>
+            <td data-title="規格">五斤</td>
             <td data-title="數量">1</td>
             <td data-title="單價">NT$1,000</td>
             <td data-title="總價">NT$1,000</td>
@@ -161,6 +164,10 @@
             <span>NT$120</span>
           </div>
           <div class="item">
+            <span>黑貓貨款代收費</span>
+            <span>NT$30</span>
+          </div>
+          <div class="item">
             <span>折扣</span>
             <span>- NT$240</span>
           </div>
@@ -171,7 +178,7 @@
           <hr>
           <div class="item">
             <span>總計</span>
-            <span class="final-total">NT$2,160</span>
+            <span class="final-total">NT$2,190</span>
           </div>
         </div>
       </div>
@@ -245,7 +252,7 @@
           <label class="option-button">
             <input type="radio" name="delivery-method" value="自行取貨">
             <div class="content">
-              <span class="option-card__text">自行取貨</span>
+              <span class="option-card__text">自行取貨（限週六日，需提前預約） </span>
               <div class="payment-logo">
                 <img src="images/shopping-bag.png" alt="自行取貨">
               </div>
@@ -253,7 +260,7 @@
           </label>
         </div>
 
-        <div id="shared-checkbox" style="display: none;" ->
+        <div id="shared-checkbox" style="display: none;">
           <label class="checkbox-container">
             <input type="checkbox" id="sync-member"> 同訂購人
           </label>
@@ -269,6 +276,21 @@
               <option value="13時前">13時前</option>
               <option value="14時～18時">14時～18時</option>
             </select>
+          </div>
+
+
+          <div class="checkbox-group">
+            <label class="checkbox-container">
+              <input type="checkbox" id="admin-collect">
+              <span>管理員代收</span>
+            </label>
+          </div>
+
+          <div class="checkbox-group">
+            <label class="checkbox-container">
+              <input type="checkbox" id="call-before-arrival">
+              <span>到貨前請電聯</span>
+            </label>
           </div>
 
           <div class="block-title mb-0">收貨人資訊</div>
@@ -302,7 +324,10 @@
         <!-- 自行取貨欄位 -->
         <div id="address-section" class="flex-column-block w-100" style="display: none;">
           <div class="notice-text">
-            請注意！自行取貨僅開放 六、日，需與農場先預約時間！
+            本農場僅開放週六、週日自取，為了確保荔枝新鮮現採，請務必先與我們預約時間！請洽 <a href="https://line.me/R/ti/p/@cbf5266m" class="line-logo-btn"
+              target="_blank" title="Line線上諮詢">
+              <img src="images/line-logo.png" alt="line-icon" />
+            </a> 聯繫
           </div>
           <div class="block-title mb-0">取貨人資訊</div>
 
@@ -328,16 +353,7 @@
 
         <div class="form-input flex-block option-button-block">
           <label class="option-button">
-            <input type="radio" name="payment-method" value="超商代碼繳費" checked>
-            <div class="content">
-              <span class="option-card__text">超商代碼繳費</span>
-              <div class="payment-logo">
-                <img src="images/code-phone.png" alt="超商代碼繳費">
-              </div>
-            </div>
-          </label>
-          <label class="option-button">
-            <input type="radio" name="payment-method" value="轉帳/匯款">
+            <input type="radio" name="payment-method" value="轉帳/匯款" checked>
             <div class="content">
               <span class="option-card__text">轉帳/匯款</span>
               <div class="payment-logo">
@@ -355,18 +371,9 @@
             </div>
           </label>
           <label class="option-button">
-            <input type="radio" name="payment-method" value="信用卡">
-            <div class="content">
-              <span class="option-card__text">信用卡</span>
-              <div class="payment-logo">
-                <img src="images/credit-card.png" alt="信用卡">
-              </div>
-            </div>
-          </label>
-          <label class="option-button">
             <input type="radio" name="payment-method" value="黑貓貨到付款">
             <div class="content">
-              <span class="option-card__text">黑貓貨到付款</span>
+              <span class="option-card__text">黑貓貨到付款 (需另加收 <span class="text-danger">30元</span> 黑貓貨款代收費)</span>
               <div class="payment-logo">
                 <img src="images/black-cat.png" alt="黑貓貨到付款">
               </div>
@@ -381,6 +388,15 @@
               </div>
             </div>
           </label>
+          <label class="option-button">
+            <input type="radio" name="payment-method" value="信用卡">
+            <div class="content">
+              <span class="option-card__text">信用卡</span>
+              <div class="payment-logo">
+                <img src="images/credit-card.png" alt="信用卡">
+              </div>
+            </div>
+          </label>
         </div>
 
         <div class="notice-text payment" style="display: none;">
@@ -392,12 +408,35 @@
       <!-- 訂單備註 -->
       <section class="flex-column-block w-100">
         <div class="form-title">訂單備註</div>
+        <!-- 管理員代收   -->
+        <!-- 到貨前請電聯  -->
         <div class="block-title mb-0">
           訂單備註
         </div>
         <div class="form-input">
-          <textarea id="order-remark" name="order-remark" placeholder="請輸入備註" rows="5"></textarea>
+          <textarea id="order-remark" name="order-remark" placeholder="轉帳末五碼 / 需要農民收據，統編 12345678 / 請於平日配送"
+            rows="5"></textarea>
         </div>
+      </section>
+
+      <section class="cart-notice-block">
+        <ul>
+          <li>
+            <strong>【支持小農，手動轉帳】</strong><br>
+            歡迎優先使用手動轉帳，減少金流負擔，讓我們能更專注於提升每一顆荔枝的品質。轉帳後請至「訂單查詢」回報帳號末五碼或上傳截圖，會盡速為您對帳。
+            <hr>
+          </li>
+          <li>
+            <strong>【報帳收據需求】</strong><br>
+            若需「農民收據」，請於上方備註欄註明公司抬頭與統編，我們將隨貨為您附上。
+            <hr>
+          </li>
+          <li>
+            <strong>【產季配送提醒】</strong><br>
+            玉荷包受天氣與物流運能影響，若因配送繁忙導致稍有延遲，還請您海涵。我們會盡力為您備註要求，讓新鮮美味準時送達！
+          </li>
+
+        </ul>
       </section>
 
       <div class="btns-block">
@@ -523,7 +562,8 @@
       <ul class="footer-right">
         <li>聯絡地址：高雄市大樹區</li>
         <li>
-          聯絡電話：<a href="tel:+886-9-86535272" class="text-decoration-underline">0986535272</a>
+          聯絡電話：<a href="tel:+886-9-86535272" class="text-decoration-underline">0986-535-272</a>、
+          <a href="tel:+886-9-21046049" class="text-decoration-underline">0921-046-049</a>
         </li>
         <li>
           聯絡信箱：<a href="mailto:hbcagri100@gmail.com" class="text-decoration-underline">hbcagri100@gmail.com</a>
