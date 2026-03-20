@@ -91,6 +91,12 @@
       bottom: 1.75rem;
     }
   }
+
+  @include desktop {
+    .news-card {
+      width: 100%;
+    }
+  }
 }
 
 .block-article {

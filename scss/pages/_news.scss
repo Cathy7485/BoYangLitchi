@@ -1,9 +1,19 @@
+// 分類
+.news-content {
+  display: none;
+
+  &.active {
+    display: block;
+  }
+}
+
 .news-list {
   padding-left: 0;
   margin-bottom: 0;
   display: flex;
   justify-content: flex-start;
   align-items: center;
+  flex-wrap: wrap;
   gap: 1.5rem;
 
   @include desktop {
@@ -12,13 +22,13 @@
 }
 
 .news-card {
+  width: calc(100% / 2 - 0.75rem);
   display: flex;
   justify-content: flex-start;
   gap: 1rem;
   background: white;
   padding: 1rem;
   box-shadow: 0 8px 0 0 $accent-darkRed;
-  flex: 1;
 
   .news-title {
     font-size: 1.5rem;
@@ -34,10 +44,12 @@
 
   .img-box {
     width: 48%;
+    flex-shrink: 0;
 
     img {
+      display: block;
       width: 100%;
-      height: 100%;
+      height: auto;
       object-fit: contain;
     }
   }
