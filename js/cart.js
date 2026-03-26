@@ -263,3 +263,48 @@ if (sortSelect) {
     // console.log(btn.innerText);
   });
 }
+
+// --------------
+
+// 購物車頁面，按鈕快速文字範本
+const inputHelpers = document.getElementById("input-helpers");
+const insertTextBlock = document.getElementById("order-remark");
+
+if (inputHelpers) {
+  inputHelpers.addEventListener("click", (e) => {
+    e.preventDefault();
+    const targetBtn = e.target.closest(".text-button");
+    if (!targetBtn) return;
+
+    const insertText = targetBtn.textContent.trim();
+
+    let currentText = insertTextBlock.value.trim();
+    currentText = currentText.replace(/[，,]\s*$/, ""); //刪除多於逗號
+
+    if (insertTextBlock.value.includes(insertText)) {
+      targetBtn.classList.add("disabled");
+      insertTextBlock.focus();
+      return;
+    }
+
+    const hasText = currentText.length > 0;
+    hasText
+      ? (insertTextBlock.value = `${currentText}，${insertText}`)
+      : (insertTextBlock.value = insertText);
+
+    insertTextBlock.focus();
+  });
+}
+
+// 監聽輸入框文字，移除按鈕disabled樣式
+if (insertTextBlock) {
+  insertTextBlock.addEventListener("input", () => {
+    const textBtns = document.querySelectorAll(".text-button");
+    textBtns.forEach((item) => {
+      if (!insertTextBlock.value.includes(item.textContent)) {
+        item.classList.remove("disabled");
+      }
+    });
+  });
+}
+// --------------

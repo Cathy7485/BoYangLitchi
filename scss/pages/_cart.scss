@@ -299,3 +299,26 @@
   font-weight: 700;
   color: $accent-darkBrown;
 }
+
+// 購物車快速文字範本按鈕
+#input-helpers {
+  .text-button {
+    outline: none;
+    background: transparent;
+    box-shadow: none;
+    border: solid 2px $primary;
+    font-size: 1rem;
+    font-weight: 600;
+    color: $primary;
+    transition: all 0.3s;
+
+    &:hover {
+      background: rgba(0, 55, 58, 0.5);
+      color: white;
+    }
+
+    &.disabled {
+      cursor: no-drop;
+    }
+  }
+}
